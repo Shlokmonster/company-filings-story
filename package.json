@@ -12,6 +12,7 @@
     "preview": "vite preview",
     "types": "tsc --noEmit",
     "test": "vitest run",
+    "samples": "node scripts/make-samples.mjs",
     "format": "prettier --write .",
     "check": "prettier --check . && tsc --noEmit && vitest run"
   },

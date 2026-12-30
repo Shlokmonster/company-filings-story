@@ -1,0 +1,2646 @@
+{
+  "company": "Shree Venkateshwara Lakshminarayana Agricultural Implements and Cold Storage Company Private Limited",
+  "filings": [
+    {
+      "id": "S1001",
+      "form": "Incorporation",
+      "filed": "1980-05-19",
+      "financial_year": null,
+      "directors": [
+        "Venkataramana Subrahmanyam Lakshminarayanan",
+        "Padmavathi Krishnamurthy Iyengar",
+        "Thirunavukkarasu Balasubramaniam Pillai",
+        "Shakuntala Devi Raghunathan Deshpande"
+      ],
+      "capital_inr": 200000
+    },
+    {
+      "id": "S1002",
+      "form": "Accounts",
+      "filed": "1981-10-20",
+      "financial_year": "1980-81",
+      "unit": "rupees",
+      "revenue": 940000,
+      "profit": 37600
+    },
+    {
+      "id": "S1003",
+      "form": "Notice of registered office",
+      "filed": "1981-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1004",
+      "form": "Notice of registered office",
+      "filed": "1981-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1005",
+      "form": "Notice of registered office",
+      "filed": "1981-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1006",
+      "form": "Notice of registered office",
+      "filed": "1981-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1007",
+      "form": "Notice of registered office",
+      "filed": "1981-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1008",
+      "form": "Notice of registered office",
+      "filed": "1981-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1009",
+      "form": "Loan registered",
+      "filed": "1982-07-08",
+      "financial_year": null,
+      "lender": "Sample Bank, Branch 2",
+      "amount_inr": 148625
+    },
+    {
+      "id": "S1010",
+      "form": "Accounts",
+      "filed": "1982-10-21",
+      "financial_year": "1981-82",
+      "unit": "rupees",
+      "revenue": 1146800,
+      "profit": 59633.6
+    },
+    {
+      "id": "S1011",
+      "form": "Annual return",
+      "filed": "1982-11-16",
+      "financial_year": "1981-82",
+      "shareholders": 4
+    },
+    {
+      "id": "S1012",
+      "form": "Notice of registered office",
+      "filed": "1982-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1013",
+      "form": "Notice of registered office",
+      "filed": "1982-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1014",
+      "form": "Notice of registered office",
+      "filed": "1982-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1015",
+      "form": "Notice of registered office",
+      "filed": "1982-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1016",
+      "form": "Notice of registered office",
+      "filed": "1982-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1017",
+      "form": "Notice of registered office",
+      "filed": "1982-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1018",
+      "form": "Accounts",
+      "filed": "1983-01-12",
+      "financial_year": "1981-82",
+      "unit": "rupees",
+      "revenue": 1169736,
+      "profit": 59633.6,
+      "note": "Revised"
+    },
+    {
+      "id": "S1019",
+      "form": "Accounts",
+      "filed": "1983-10-22",
+      "financial_year": "1982-83",
+      "unit": "rupees",
+      "revenue": 1238544,
+      "profit": 79266.82
+    },
+    {
+      "id": "S1020",
+      "form": "Annual return",
+      "filed": "1983-11-17",
+      "financial_year": "1982-83",
+      "shareholders": 4
+    },
+    {
+      "id": "S1021",
+      "form": "Notice of registered office",
+      "filed": "1983-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1022",
+      "form": "Notice of registered office",
+      "filed": "1983-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1023",
+      "form": "Notice of registered office",
+      "filed": "1983-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1024",
+      "form": "Notice of registered office",
+      "filed": "1983-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1025",
+      "form": "Notice of registered office",
+      "filed": "1983-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1026",
+      "form": "Notice of registered office",
+      "filed": "1983-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1027",
+      "form": "Share allotment",
+      "filed": "1984-08-21",
+      "financial_year": null,
+      "shares": 2984,
+      "raised_inr": 133072
+    },
+    {
+      "id": "S1028",
+      "form": "Director left",
+      "filed": "1984-09-01",
+      "financial_year": null,
+      "name": "Mohammed Abdul Rahman Siddiqui"
+    },
+    {
+      "id": "S1029",
+      "form": "Director joined",
+      "filed": "1984-09-01",
+      "financial_year": null,
+      "name": "Annapoorna Venkateshwara Bhattacharyya"
+    },
+    {
+      "id": "S1030",
+      "form": "Accounts",
+      "filed": "1984-10-23",
+      "financial_year": "1983-84",
+      "unit": "rupees",
+      "revenue": 1164231.36,
+      "profit": -69853.88
+    },
+    {
+      "id": "S1031",
+      "form": "Annual return",
+      "filed": "1984-11-18",
+      "financial_year": "1983-84",
+      "shareholders": 4
+    },
+    {
+      "id": "S1032",
+      "form": "Notice of registered office",
+      "filed": "1984-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1033",
+      "form": "Notice of registered office",
+      "filed": "1984-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1034",
+      "form": "Notice of registered office",
+      "filed": "1984-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1035",
+      "form": "Notice of registered office",
+      "filed": "1984-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1036",
+      "form": "Notice of registered office",
+      "filed": "1984-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1037",
+      "form": "Notice of registered office",
+      "filed": "1984-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1038",
+      "form": "Accounts",
+      "filed": "1985-10-24",
+      "financial_year": "1984-85",
+      "unit": "rupees",
+      "revenue": 1478573.83,
+      "profit": 130114.5
+    },
+    {
+      "id": "S1039",
+      "form": "Annual return",
+      "filed": "1985-11-19",
+      "financial_year": "1984-85",
+      "shareholders": 5
+    },
+    {
+      "id": "S1040",
+      "form": "Notice of registered office",
+      "filed": "1985-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1041",
+      "form": "Notice of registered office",
+      "filed": "1985-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1042",
+      "form": "Notice of registered office",
+      "filed": "1985-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1043",
+      "form": "Notice of registered office",
+      "filed": "1985-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1044",
+      "form": "Notice of registered office",
+      "filed": "1985-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1045",
+      "form": "Notice of registered office",
+      "filed": "1985-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1046",
+      "form": "Accounts",
+      "filed": "1986-10-25",
+      "financial_year": "1985-86",
+      "unit": "lakhs",
+      "revenue": 20.7,
+      "profit": 0.83
+    },
+    {
+      "id": "S1047",
+      "form": "Notice of registered office",
+      "filed": "1986-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1048",
+      "form": "Notice of registered office",
+      "filed": "1986-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1049",
+      "form": "Notice of registered office",
+      "filed": "1986-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1050",
+      "form": "Notice of registered office",
+      "filed": "1986-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1051",
+      "form": "Notice of registered office",
+      "filed": "1986-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1052",
+      "form": "Notice of registered office",
+      "filed": "1986-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1053",
+      "form": "Accounts",
+      "filed": "1987-10-26",
+      "financial_year": "1986-87",
+      "unit": "lakhs",
+      "revenue": 23.18,
+      "profit": 1.21
+    },
+    {
+      "id": "S1054",
+      "form": "Annual return",
+      "filed": "1987-11-21",
+      "financial_year": "1986-87",
+      "shareholders": 5
+    },
+    {
+      "id": "S1055",
+      "form": "Notice of registered office",
+      "filed": "1987-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1056",
+      "form": "Notice of registered office",
+      "filed": "1987-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1057",
+      "form": "Notice of registered office",
+      "filed": "1987-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1058",
+      "form": "Notice of registered office",
+      "filed": "1987-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1059",
+      "form": "Notice of registered office",
+      "filed": "1987-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1060",
+      "form": "Notice of registered office",
+      "filed": "1987-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1061",
+      "form": "Loan registered",
+      "filed": "1988-07-08",
+      "financial_year": null,
+      "lender": "Sample Bank, Branch 8",
+      "amount_inr": 232109
+    },
+    {
+      "id": "S1062",
+      "form": "Accounts",
+      "filed": "1988-10-27",
+      "financial_year": "1987-88",
+      "unit": "lakhs",
+      "revenue": 23.88,
+      "profit": 1.53
+    },
+    {
+      "id": "S1063",
+      "form": "Annual return",
+      "filed": "1988-11-22",
+      "financial_year": "1987-88",
+      "shareholders": 5
+    },
+    {
+      "id": "S1064",
+      "form": "Notice of registered office",
+      "filed": "1988-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1065",
+      "form": "Notice of registered office",
+      "filed": "1988-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1066",
+      "form": "Notice of registered office",
+      "filed": "1988-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1067",
+      "form": "Notice of registered office",
+      "filed": "1988-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1068",
+      "form": "Notice of registered office",
+      "filed": "1988-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1069",
+      "form": "Notice of registered office",
+      "filed": "1988-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1070",
+      "form": "Accounts",
+      "filed": "1989-10-28",
+      "financial_year": "1988-89",
+      "unit": "rupees",
+      "revenue": 1934244.26,
+      "profit": -116054.66
+    },
+    {
+      "id": "S1071",
+      "form": "Annual return",
+      "filed": "1989-11-23",
+      "financial_year": "1988-89",
+      "shareholders": 6
+    },
+    {
+      "id": "S1072",
+      "form": "Notice of registered office",
+      "filed": "1989-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1073",
+      "form": "Notice of registered office",
+      "filed": "1989-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1074",
+      "form": "Notice of registered office",
+      "filed": "1989-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1075",
+      "form": "Notice of registered office",
+      "filed": "1989-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1076",
+      "form": "Notice of registered office",
+      "filed": "1989-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1077",
+      "form": "Notice of registered office",
+      "filed": "1989-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1078",
+      "form": "Accounts",
+      "filed": "1990-10-29",
+      "financial_year": "1989-90",
+      "unit": "lakhs",
+      "revenue": 22.82,
+      "profit": 2.01
+    },
+    {
+      "id": "S1079",
+      "form": "Annual return",
+      "filed": "1990-11-24",
+      "financial_year": "1989-90",
+      "shareholders": 6
+    },
+    {
+      "id": "S1080",
+      "form": "Notice of registered office",
+      "filed": "1990-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1081",
+      "form": "Notice of registered office",
+      "filed": "1990-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1082",
+      "form": "Notice of registered office",
+      "filed": "1990-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1083",
+      "form": "Notice of registered office",
+      "filed": "1990-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1084",
+      "form": "Notice of registered office",
+      "filed": "1990-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1085",
+      "form": "Notice of registered office",
+      "filed": "1990-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1086",
+      "form": "Accounts",
+      "filed": "1991-01-12",
+      "financial_year": "1989-90",
+      "unit": "lakhs",
+      "revenue": 23.28,
+      "profit": 2.01,
+      "note": "Revised"
+    },
+    {
+      "id": "S1087",
+      "form": "Director left",
+      "filed": "1991-09-01",
+      "financial_year": null,
+      "name": "Annapoorna Venkateshwara Bhattacharyya"
+    },
+    {
+      "id": "S1088",
+      "form": "Director joined",
+      "filed": "1991-09-01",
+      "financial_year": null,
+      "name": "Venkataramana Subrahmanyam Lakshminarayanan"
+    },
+    {
+      "id": "S1089",
+      "form": "Accounts",
+      "filed": "1991-10-20",
+      "financial_year": "1990-91",
+      "unit": "lakhs",
+      "revenue": 28.53,
+      "profit": 1.14
+    },
+    {
+      "id": "S1090",
+      "form": "Notice of registered office",
+      "filed": "1991-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1091",
+      "form": "Notice of registered office",
+      "filed": "1991-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1092",
+      "form": "Notice of registered office",
+      "filed": "1991-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1093",
+      "form": "Notice of registered office",
+      "filed": "1991-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1094",
+      "form": "Notice of registered office",
+      "filed": "1991-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1095",
+      "form": "Notice of registered office",
+      "filed": "1991-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1096",
+      "form": "Accounts",
+      "filed": "1992-10-21",
+      "financial_year": "1991-92",
+      "unit": "lakhs",
+      "revenue": 37.37,
+      "profit": 1.94
+    },
+    {
+      "id": "S1097",
+      "form": "Annual return",
+      "filed": "1992-11-26",
+      "financial_year": "1991-92",
+      "shareholders": 6
+    },
+    {
+      "id": "S1098",
+      "form": "Notice of registered office",
+      "filed": "1992-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1099",
+      "form": "Notice of registered office",
+      "filed": "1992-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1100",
+      "form": "Notice of registered office",
+      "filed": "1992-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1101",
+      "form": "Notice of registered office",
+      "filed": "1992-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1102",
+      "form": "Notice of registered office",
+      "filed": "1992-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1103",
+      "form": "Notice of registered office",
+      "filed": "1992-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1104",
+      "form": "Share allotment",
+      "filed": "1993-08-21",
+      "financial_year": null,
+      "shares": 2993,
+      "raised_inr": 443201
+    },
+    {
+      "id": "S1105",
+      "form": "Accounts",
+      "filed": "1993-10-22",
+      "financial_year": "1992-93",
+      "unit": "lakhs",
+      "revenue": 45.6,
+      "profit": 2.92
+    },
+    {
+      "id": "S1106",
+      "form": "Annual return",
+      "filed": "1993-11-15",
+      "financial_year": "1992-93",
+      "shareholders": 7
+    },
+    {
+      "id": "S1107",
+      "form": "Notice of registered office",
+      "filed": "1993-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1108",
+      "form": "Notice of registered office",
+      "filed": "1993-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1109",
+      "form": "Notice of registered office",
+      "filed": "1993-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1110",
+      "form": "Notice of registered office",
+      "filed": "1993-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1111",
+      "form": "Notice of registered office",
+      "filed": "1993-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1112",
+      "form": "Notice of registered office",
+      "filed": "1993-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1113",
+      "form": "Loan registered",
+      "filed": "1994-07-08",
+      "financial_year": null,
+      "lender": "Sample Bank, Branch 5",
+      "amount_inr": 555479
+    },
+    {
+      "id": "S1114",
+      "form": "Accounts",
+      "filed": "1997-10-26",
+      "financial_year": "1996-97",
+      "unit": "lakhs",
+      "revenue": 82.3,
+      "profit": 4.28
+    },
+    {
+      "id": "S1115",
+      "form": "Annual return",
+      "filed": "1997-11-19",
+      "financial_year": "1996-97",
+      "shareholders": 8
+    },
+    {
+      "id": "S1116",
+      "form": "Notice of registered office",
+      "filed": "1997-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1117",
+      "form": "Notice of registered office",
+      "filed": "1997-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1118",
+      "form": "Notice of registered office",
+      "filed": "1997-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1119",
+      "form": "Notice of registered office",
+      "filed": "1997-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1120",
+      "form": "Notice of registered office",
+      "filed": "1997-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1121",
+      "form": "Notice of registered office",
+      "filed": "1997-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1122",
+      "form": "Director left",
+      "filed": "1998-09-01",
+      "financial_year": null,
+      "name": "Venkataramana Subrahmanyam Lakshminarayanan"
+    },
+    {
+      "id": "S1123",
+      "form": "Director joined",
+      "filed": "1998-09-01",
+      "financial_year": null,
+      "name": "Padmavathi Krishnamurthy Iyengar"
+    },
+    {
+      "id": "S1124",
+      "form": "Accounts",
+      "filed": "1998-10-27",
+      "financial_year": "1997-98",
+      "unit": "lakhs",
+      "revenue": 92.18,
+      "profit": 5.9
+    },
+    {
+      "id": "S1125",
+      "form": "Annual return",
+      "filed": "1998-11-20",
+      "financial_year": "1997-98",
+      "shareholders": 8
+    },
+    {
+      "id": "S1126",
+      "form": "Notice of registered office",
+      "filed": "1998-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1127",
+      "form": "Notice of registered office",
+      "filed": "1998-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1128",
+      "form": "Notice of registered office",
+      "filed": "1998-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1129",
+      "form": "Notice of registered office",
+      "filed": "1998-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1130",
+      "form": "Notice of registered office",
+      "filed": "1998-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1131",
+      "form": "Notice of registered office",
+      "filed": "1998-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1132",
+      "form": "Accounts",
+      "filed": "1999-01-12",
+      "financial_year": "1997-98",
+      "unit": "lakhs",
+      "revenue": 94.02,
+      "profit": 5.9,
+      "note": "Revised"
+    },
+    {
+      "id": "S1133",
+      "form": "Accounts",
+      "filed": "1999-10-28",
+      "financial_year": "1998-99",
+      "unit": "lakhs",
+      "revenue": 94.95,
+      "profit": 7.22
+    },
+    {
+      "id": "S1134",
+      "form": "Annual return",
+      "filed": "1999-11-21",
+      "financial_year": "1998-99",
+      "shareholders": 8
+    },
+    {
+      "id": "S1135",
+      "form": "Notice of registered office",
+      "filed": "1999-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1136",
+      "form": "Notice of registered office",
+      "filed": "1999-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1137",
+      "form": "Notice of registered office",
+      "filed": "1999-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1138",
+      "form": "Notice of registered office",
+      "filed": "1999-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1139",
+      "form": "Notice of registered office",
+      "filed": "1999-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1140",
+      "form": "Notice of registered office",
+      "filed": "1999-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1141",
+      "form": "Loan registered",
+      "filed": "2000-07-08",
+      "financial_year": null,
+      "lender": "Sample Bank, Branch 2",
+      "amount_inr": 1088984
+    },
+    {
+      "id": "S1142",
+      "form": "Accounts",
+      "filed": "2000-10-29",
+      "financial_year": "1999-00",
+      "unit": "lakhs",
+      "revenue": 76.91,
+      "profit": -4.61
+    },
+    {
+      "id": "S1143",
+      "form": "Annual return",
+      "filed": "2000-11-22",
+      "financial_year": "1999-00",
+      "shareholders": 8
+    },
+    {
+      "id": "S1144",
+      "form": "Notice of registered office",
+      "filed": "2000-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1145",
+      "form": "Notice of registered office",
+      "filed": "2000-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1146",
+      "form": "Notice of registered office",
+      "filed": "2000-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1147",
+      "form": "Notice of registered office",
+      "filed": "2000-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1148",
+      "form": "Notice of registered office",
+      "filed": "2000-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1149",
+      "form": "Notice of registered office",
+      "filed": "2000-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1150",
+      "form": "Accounts",
+      "filed": "2001-10-20",
+      "financial_year": "2000-01",
+      "unit": "lakhs",
+      "revenue": 90.75,
+      "profit": 3.63
+    },
+    {
+      "id": "S1151",
+      "form": "Notice of registered office",
+      "filed": "2001-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1152",
+      "form": "Notice of registered office",
+      "filed": "2001-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1153",
+      "form": "Notice of registered office",
+      "filed": "2001-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1154",
+      "form": "Notice of registered office",
+      "filed": "2001-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1155",
+      "form": "Notice of registered office",
+      "filed": "2001-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1156",
+      "form": "Notice of registered office",
+      "filed": "2001-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1157",
+      "form": "Share allotment",
+      "filed": "2002-08-21",
+      "financial_year": null,
+      "shares": 3002,
+      "raised_inr": 1337408
+    },
+    {
+      "id": "S1158",
+      "form": "Accounts",
+      "filed": "2002-10-21",
+      "financial_year": "2001-02",
+      "unit": "lakhs",
+      "revenue": 113.44,
+      "profit": 5.9
+    },
+    {
+      "id": "S1159",
+      "form": "Annual return",
+      "filed": "2002-11-24",
+      "financial_year": "2001-02",
+      "shareholders": 9
+    },
+    {
+      "id": "S1160",
+      "form": "Notice of registered office",
+      "filed": "2002-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1161",
+      "form": "Notice of registered office",
+      "filed": "2002-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1162",
+      "form": "Notice of registered office",
+      "filed": "2002-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1163",
+      "form": "Notice of registered office",
+      "filed": "2002-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1164",
+      "form": "Notice of registered office",
+      "filed": "2002-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1165",
+      "form": "Notice of registered office",
+      "filed": "2002-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1166",
+      "form": "Accounts",
+      "filed": "2003-10-22",
+      "financial_year": "2002-03",
+      "unit": "lakhs",
+      "revenue": 148.6,
+      "profit": 9.51
+    },
+    {
+      "id": "S1167",
+      "form": "Annual return",
+      "filed": "2003-11-25",
+      "financial_year": "2002-03",
+      "shareholders": 9
+    },
+    {
+      "id": "S1168",
+      "form": "Notice of registered office",
+      "filed": "2003-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1169",
+      "form": "Notice of registered office",
+      "filed": "2003-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1170",
+      "form": "Notice of registered office",
+      "filed": "2003-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1171",
+      "form": "Notice of registered office",
+      "filed": "2003-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1172",
+      "form": "Notice of registered office",
+      "filed": "2003-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1173",
+      "form": "Notice of registered office",
+      "filed": "2003-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1174",
+      "form": "Accounts",
+      "filed": "2004-10-23",
+      "financial_year": "2003-04",
+      "unit": "lakhs",
+      "revenue": 181.29,
+      "profit": 13.78
+    },
+    {
+      "id": "S1175",
+      "form": "Annual return",
+      "filed": "2004-11-26",
+      "financial_year": "2003-04",
+      "shareholders": 9
+    },
+    {
+      "id": "S1176",
+      "form": "Notice of registered office",
+      "filed": "2004-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1177",
+      "form": "Notice of registered office",
+      "filed": "2004-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1178",
+      "form": "Notice of registered office",
+      "filed": "2004-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1179",
+      "form": "Notice of registered office",
+      "filed": "2004-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1180",
+      "form": "Notice of registered office",
+      "filed": "2004-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1181",
+      "form": "Notice of registered office",
+      "filed": "2004-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1182",
+      "form": "Director left",
+      "filed": "2005-09-01",
+      "financial_year": null,
+      "name": "Padmavathi Krishnamurthy Iyengar"
+    },
+    {
+      "id": "S1183",
+      "form": "Director joined",
+      "filed": "2005-09-01",
+      "financial_year": null,
+      "name": "Thirunavukkarasu Balasubramaniam Pillai"
+    },
+    {
+      "id": "S1184",
+      "form": "Accounts",
+      "filed": "2005-10-24",
+      "financial_year": "2004-05",
+      "unit": "lakhs",
+      "revenue": 195.8,
+      "profit": 17.23
+    },
+    {
+      "id": "S1185",
+      "form": "Annual return",
+      "filed": "2005-11-15",
+      "financial_year": "2004-05",
+      "shareholders": 10
+    },
+    {
+      "id": "S1186",
+      "form": "Notice of registered office",
+      "filed": "2005-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1187",
+      "form": "Notice of registered office",
+      "filed": "2005-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1188",
+      "form": "Notice of registered office",
+      "filed": "2005-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1189",
+      "form": "Notice of registered office",
+      "filed": "2005-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1190",
+      "form": "Notice of registered office",
+      "filed": "2005-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1191",
+      "form": "Notice of registered office",
+      "filed": "2005-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1192",
+      "form": "Loan registered",
+      "filed": "2006-07-08",
+      "financial_year": null,
+      "lender": "Sample Bank, Branch 8",
+      "amount_inr": 2804903
+    },
+    {
+      "id": "S1193",
+      "form": "Accounts",
+      "filed": "2006-10-25",
+      "financial_year": "2005-06",
+      "unit": "lakhs",
+      "revenue": 184.05,
+      "profit": -11.04
+    },
+    {
+      "id": "S1194",
+      "form": "Notice of registered office",
+      "filed": "2006-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1195",
+      "form": "Notice of registered office",
+      "filed": "2006-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1196",
+      "form": "Notice of registered office",
+      "filed": "2006-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1197",
+      "form": "Notice of registered office",
+      "filed": "2006-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1198",
+      "form": "Notice of registered office",
+      "filed": "2006-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1199",
+      "form": "Notice of registered office",
+      "filed": "2006-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1200",
+      "form": "Accounts",
+      "filed": "2007-01-12",
+      "financial_year": "2005-06",
+      "unit": "lakhs",
+      "revenue": 187.73,
+      "profit": -11.04,
+      "note": "Revised"
+    },
+    {
+      "id": "S1201",
+      "form": "Accounts",
+      "filed": "2007-10-26",
+      "financial_year": "2006-07",
+      "unit": "lakhs",
+      "revenue": 233.74,
+      "profit": 12.15
+    },
+    {
+      "id": "S1202",
+      "form": "Annual return",
+      "filed": "2007-11-17",
+      "financial_year": "2006-07",
+      "shareholders": 10
+    },
+    {
+      "id": "S1203",
+      "form": "Notice of registered office",
+      "filed": "2007-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1204",
+      "form": "Notice of registered office",
+      "filed": "2007-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1205",
+      "form": "Notice of registered office",
+      "filed": "2007-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1206",
+      "form": "Notice of registered office",
+      "filed": "2007-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1207",
+      "form": "Notice of registered office",
+      "filed": "2007-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1208",
+      "form": "Notice of registered office",
+      "filed": "2007-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1209",
+      "form": "Accounts",
+      "filed": "2008-10-27",
+      "financial_year": "2007-08",
+      "unit": "lakhs",
+      "revenue": 327.24,
+      "profit": 20.94
+    },
+    {
+      "id": "S1210",
+      "form": "Annual return",
+      "filed": "2008-11-18",
+      "financial_year": "2007-08",
+      "shareholders": 10
+    },
+    {
+      "id": "S1211",
+      "form": "Notice of registered office",
+      "filed": "2008-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1212",
+      "form": "Notice of registered office",
+      "filed": "2008-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1213",
+      "form": "Notice of registered office",
+      "filed": "2008-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1214",
+      "form": "Notice of registered office",
+      "filed": "2008-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1215",
+      "form": "Notice of registered office",
+      "filed": "2008-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1216",
+      "form": "Notice of registered office",
+      "filed": "2008-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1217",
+      "form": "Accounts",
+      "filed": "2009-10-28",
+      "financial_year": "2008-09",
+      "unit": "lakhs",
+      "revenue": 366.51,
+      "profit": 27.85
+    },
+    {
+      "id": "S1218",
+      "form": "Annual return",
+      "filed": "2009-11-19",
+      "financial_year": "2008-09",
+      "shareholders": 11
+    },
+    {
+      "id": "S1219",
+      "form": "Notice of registered office",
+      "filed": "2009-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1220",
+      "form": "Notice of registered office",
+      "filed": "2009-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1221",
+      "form": "Notice of registered office",
+      "filed": "2009-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1222",
+      "form": "Notice of registered office",
+      "filed": "2009-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1223",
+      "form": "Notice of registered office",
+      "filed": "2009-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1224",
+      "form": "Notice of registered office",
+      "filed": "2009-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1225",
+      "form": "Accounts",
+      "filed": "2010-10-29",
+      "financial_year": "2009-10",
+      "unit": "lakhs",
+      "revenue": 377.5,
+      "profit": 33.22
+    },
+    {
+      "id": "S1226",
+      "form": "Annual return",
+      "filed": "2010-11-20",
+      "financial_year": "2009-10",
+      "shareholders": 11
+    },
+    {
+      "id": "S1227",
+      "form": "Notice of registered office",
+      "filed": "2010-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1228",
+      "form": "Notice of registered office",
+      "filed": "2010-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1229",
+      "form": "Notice of registered office",
+      "filed": "2010-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1230",
+      "form": "Notice of registered office",
+      "filed": "2010-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1231",
+      "form": "Notice of registered office",
+      "filed": "2010-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1232",
+      "form": "Notice of registered office",
+      "filed": "2010-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1233",
+      "form": "Share allotment",
+      "filed": "2011-08-21",
+      "financial_year": null,
+      "shares": 3011,
+      "raised_inr": 3247352
+    },
+    {
+      "id": "S1234",
+      "form": "Accounts",
+      "filed": "2011-10-20",
+      "financial_year": "2010-11",
+      "unit": "lakhs",
+      "revenue": 305.78,
+      "profit": -18.35
+    },
+    {
+      "id": "S1235",
+      "form": "Notice of registered office",
+      "filed": "2011-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1236",
+      "form": "Notice of registered office",
+      "filed": "2011-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1237",
+      "form": "Notice of registered office",
+      "filed": "2011-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1238",
+      "form": "Notice of registered office",
+      "filed": "2011-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1239",
+      "form": "Notice of registered office",
+      "filed": "2011-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1240",
+      "form": "Notice of registered office",
+      "filed": "2011-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1241",
+      "form": "Loan registered",
+      "filed": "2012-07-08",
+      "financial_year": null,
+      "lender": "Sample Bank, Branch 5",
+      "amount_inr": 5412254
+    },
+    {
+      "id": "S1242",
+      "form": "Director left",
+      "filed": "2012-09-01",
+      "financial_year": null,
+      "name": "Thirunavukkarasu Balasubramaniam Pillai"
+    },
+    {
+      "id": "S1243",
+      "form": "Director joined",
+      "filed": "2012-09-01",
+      "financial_year": null,
+      "name": "Shakuntala Devi Raghunathan Deshpande"
+    },
+    {
+      "id": "S1244",
+      "form": "Accounts",
+      "filed": "2012-10-21",
+      "financial_year": "2011-12",
+      "unit": "lakhs",
+      "revenue": 360.82,
+      "profit": 18.76
+    },
+    {
+      "id": "S1245",
+      "form": "Annual return",
+      "filed": "2012-11-22",
+      "financial_year": "2011-12",
+      "shareholders": 11
+    },
+    {
+      "id": "S1246",
+      "form": "Notice of registered office",
+      "filed": "2012-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1247",
+      "form": "Notice of registered office",
+      "filed": "2012-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1248",
+      "form": "Notice of registered office",
+      "filed": "2012-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1249",
+      "form": "Notice of registered office",
+      "filed": "2012-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1250",
+      "form": "Notice of registered office",
+      "filed": "2012-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1251",
+      "form": "Notice of registered office",
+      "filed": "2012-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1252",
+      "form": "Accounts",
+      "filed": "2013-10-22",
+      "financial_year": "2012-13",
+      "unit": "lakhs",
+      "revenue": 451.02,
+      "profit": 28.87
+    },
+    {
+      "id": "S1253",
+      "form": "Annual return",
+      "filed": "2013-11-23",
+      "financial_year": "2012-13",
+      "shareholders": 12
+    },
+    {
+      "id": "S1254",
+      "form": "Notice of registered office",
+      "filed": "2013-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1255",
+      "form": "Notice of registered office",
+      "filed": "2013-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1256",
+      "form": "Notice of registered office",
+      "filed": "2013-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1257",
+      "form": "Notice of registered office",
+      "filed": "2013-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1258",
+      "form": "Notice of registered office",
+      "filed": "2013-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1259",
+      "form": "Notice of registered office",
+      "filed": "2013-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1260",
+      "form": "Accounts",
+      "filed": "2014-10-23",
+      "financial_year": "2013-14",
+      "unit": "lakhs",
+      "revenue": 590.84,
+      "profit": 44.9
+    },
+    {
+      "id": "S1261",
+      "form": "Annual return",
+      "filed": "2014-11-24",
+      "financial_year": "2013-14",
+      "shareholders": 12
+    },
+    {
+      "id": "S1262",
+      "form": "Notice of registered office",
+      "filed": "2014-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1263",
+      "form": "Notice of registered office",
+      "filed": "2014-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1264",
+      "form": "Notice of registered office",
+      "filed": "2014-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1265",
+      "form": "Notice of registered office",
+      "filed": "2014-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1266",
+      "form": "Notice of registered office",
+      "filed": "2014-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1267",
+      "form": "Notice of registered office",
+      "filed": "2014-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1268",
+      "form": "Accounts",
+      "filed": "2015-01-12",
+      "financial_year": "2013-14",
+      "unit": "lakhs",
+      "revenue": 602.65,
+      "profit": 44.9,
+      "note": "Revised"
+    },
+    {
+      "id": "S1269",
+      "form": "Accounts",
+      "filed": "2015-10-24",
+      "financial_year": "2014-15",
+      "unit": "lakhs",
+      "revenue": 720.82,
+      "profit": 63.43
+    },
+    {
+      "id": "S1270",
+      "form": "Annual return",
+      "filed": "2015-11-25",
+      "financial_year": "2014-15",
+      "shareholders": 12
+    },
+    {
+      "id": "S1271",
+      "form": "Notice of registered office",
+      "filed": "2015-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1272",
+      "form": "Notice of registered office",
+      "filed": "2015-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1273",
+      "form": "Notice of registered office",
+      "filed": "2015-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1274",
+      "form": "Notice of registered office",
+      "filed": "2015-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1275",
+      "form": "Notice of registered office",
+      "filed": "2015-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1276",
+      "form": "Notice of registered office",
+      "filed": "2015-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1277",
+      "form": "Accounts",
+      "filed": "2016-10-25",
+      "financial_year": "2015-16",
+      "unit": "lakhs",
+      "revenue": 778.49,
+      "profit": 31.14
+    },
+    {
+      "id": "S1278",
+      "form": "Notice of registered office",
+      "filed": "2016-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1279",
+      "form": "Notice of registered office",
+      "filed": "2016-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1280",
+      "form": "Notice of registered office",
+      "filed": "2016-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1281",
+      "form": "Notice of registered office",
+      "filed": "2016-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1282",
+      "form": "Notice of registered office",
+      "filed": "2016-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1283",
+      "form": "Notice of registered office",
+      "filed": "2016-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1284",
+      "form": "Accounts",
+      "filed": "2017-10-26",
+      "financial_year": "2016-17",
+      "unit": "lakhs",
+      "revenue": 731.78,
+      "profit": -43.91
+    },
+    {
+      "id": "S1285",
+      "form": "Annual return",
+      "filed": "2017-11-15",
+      "financial_year": "2016-17",
+      "shareholders": 13
+    },
+    {
+      "id": "S1286",
+      "form": "Notice of registered office",
+      "filed": "2017-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1287",
+      "form": "Notice of registered office",
+      "filed": "2017-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1288",
+      "form": "Notice of registered office",
+      "filed": "2017-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1289",
+      "form": "Notice of registered office",
+      "filed": "2017-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1290",
+      "form": "Notice of registered office",
+      "filed": "2017-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1291",
+      "form": "Notice of registered office",
+      "filed": "2017-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1292",
+      "form": "Loan registered",
+      "filed": "2018-07-08",
+      "financial_year": null,
+      "lender": "Sample Bank, Branch 2",
+      "amount_inr": 15613225
+    },
+    {
+      "id": "S1293",
+      "form": "Accounts",
+      "filed": "2018-10-27",
+      "financial_year": "2017-18",
+      "unit": "lakhs",
+      "revenue": 929.36,
+      "profit": 59.48
+    },
+    {
+      "id": "S1294",
+      "form": "Annual return",
+      "filed": "2018-11-16",
+      "financial_year": "2017-18",
+      "shareholders": 13
+    },
+    {
+      "id": "S1295",
+      "form": "Notice of registered office",
+      "filed": "2018-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1296",
+      "form": "Notice of registered office",
+      "filed": "2018-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1297",
+      "form": "Notice of registered office",
+      "filed": "2018-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1298",
+      "form": "Notice of registered office",
+      "filed": "2018-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1299",
+      "form": "Notice of registered office",
+      "filed": "2018-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1300",
+      "form": "Notice of registered office",
+      "filed": "2018-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1301",
+      "form": "Director left",
+      "filed": "2019-09-01",
+      "financial_year": null,
+      "name": "Shakuntala Devi Raghunathan Deshpande"
+    },
+    {
+      "id": "S1302",
+      "form": "Director joined",
+      "filed": "2019-09-01",
+      "financial_year": null,
+      "name": "Mohammed Abdul Rahman Siddiqui"
+    },
+    {
+      "id": "S1303",
+      "form": "Accounts",
+      "filed": "2019-10-28",
+      "financial_year": "2018-19",
+      "unit": "lakhs",
+      "revenue": 1301.1,
+      "profit": 98.88
+    },
+    {
+      "id": "S1304",
+      "form": "Annual return",
+      "filed": "2019-11-17",
+      "financial_year": "2018-19",
+      "shareholders": 13
+    },
+    {
+      "id": "S1305",
+      "form": "Notice of registered office",
+      "filed": "2019-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1306",
+      "form": "Notice of registered office",
+      "filed": "2019-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1307",
+      "form": "Notice of registered office",
+      "filed": "2019-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1308",
+      "form": "Notice of registered office",
+      "filed": "2019-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1309",
+      "form": "Notice of registered office",
+      "filed": "2019-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1310",
+      "form": "Notice of registered office",
+      "filed": "2019-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1311",
+      "form": "Share allotment",
+      "filed": "2020-08-21",
+      "financial_year": null,
+      "shares": 3020,
+      "raised_inr": 13508563
+    },
+    {
+      "id": "S1312",
+      "form": "Accounts",
+      "filed": "2020-10-29",
+      "financial_year": "2019-20",
+      "unit": "lakhs",
+      "revenue": 1457.23,
+      "profit": 128.24
+    },
+    {
+      "id": "S1313",
+      "form": "Annual return",
+      "filed": "2020-11-18",
+      "financial_year": "2019-20",
+      "shareholders": 13
+    },
+    {
+      "id": "S1314",
+      "form": "Notice of registered office",
+      "filed": "2020-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1315",
+      "form": "Notice of registered office",
+      "filed": "2020-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1316",
+      "form": "Notice of registered office",
+      "filed": "2020-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1317",
+      "form": "Notice of registered office",
+      "filed": "2020-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1318",
+      "form": "Notice of registered office",
+      "filed": "2020-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1319",
+      "form": "Notice of registered office",
+      "filed": "2020-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1320",
+      "form": "Accounts",
+      "filed": "2021-10-20",
+      "financial_year": "2020-21",
+      "unit": "lakhs",
+      "revenue": 1500.95,
+      "profit": 60.04
+    },
+    {
+      "id": "S1321",
+      "form": "Notice of registered office",
+      "filed": "2021-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1322",
+      "form": "Notice of registered office",
+      "filed": "2021-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1323",
+      "form": "Notice of registered office",
+      "filed": "2021-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1324",
+      "form": "Notice of registered office",
+      "filed": "2021-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1325",
+      "form": "Notice of registered office",
+      "filed": "2021-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1326",
+      "form": "Notice of registered office",
+      "filed": "2021-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1327",
+      "form": "Accounts",
+      "filed": "2022-10-21",
+      "financial_year": "2021-22",
+      "unit": "lakhs",
+      "revenue": 1215.77,
+      "profit": -72.95
+    },
+    {
+      "id": "S1328",
+      "form": "Annual return",
+      "filed": "2022-11-20",
+      "financial_year": "2021-22",
+      "shareholders": 14
+    },
+    {
+      "id": "S1329",
+      "form": "Notice of registered office",
+      "filed": "2022-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1330",
+      "form": "Notice of registered office",
+      "filed": "2022-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1331",
+      "form": "Notice of registered office",
+      "filed": "2022-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1332",
+      "form": "Notice of registered office",
+      "filed": "2022-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1333",
+      "form": "Notice of registered office",
+      "filed": "2022-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1334",
+      "form": "Notice of registered office",
+      "filed": "2022-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 1 Extension"
+    },
+    {
+      "id": "S1335",
+      "form": "Accounts",
+      "filed": "2023-01-12",
+      "financial_year": "2021-22",
+      "unit": "lakhs",
+      "revenue": 1240.09,
+      "profit": -72.95,
+      "note": "Revised"
+    },
+    {
+      "id": "S1336",
+      "form": "Accounts",
+      "filed": "2023-10-22",
+      "financial_year": "2022-23",
+      "unit": "lakhs",
+      "revenue": 1434.61,
+      "profit": 91.81
+    },
+    {
+      "id": "S1337",
+      "form": "Annual return",
+      "filed": "2023-11-21",
+      "financial_year": "2022-23",
+      "shareholders": 14
+    },
+    {
+      "id": "S1338",
+      "form": "Notice of registered office",
+      "filed": "2023-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1339",
+      "form": "Notice of registered office",
+      "filed": "2023-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1340",
+      "form": "Notice of registered office",
+      "filed": "2023-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1341",
+      "form": "Notice of registered office",
+      "filed": "2023-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1342",
+      "form": "Notice of registered office",
+      "filed": "2023-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1343",
+      "form": "Notice of registered office",
+      "filed": "2023-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 2 Extension"
+    },
+    {
+      "id": "S1344",
+      "form": "Loan registered",
+      "filed": "2024-07-08",
+      "financial_year": null,
+      "lender": "Sample Bank, Branch 8",
+      "amount_inr": 28190074
+    },
+    {
+      "id": "S1345",
+      "form": "Accounts",
+      "filed": "2024-10-23",
+      "financial_year": "2023-24",
+      "unit": "lakhs",
+      "revenue": 1793.26,
+      "profit": 136.29
+    },
+    {
+      "id": "S1346",
+      "form": "Annual return",
+      "filed": "2024-11-22",
+      "financial_year": "2023-24",
+      "shareholders": 14
+    },
+    {
+      "id": "S1347",
+      "form": "Notice of registered office",
+      "filed": "2024-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1348",
+      "form": "Notice of registered office",
+      "filed": "2024-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1349",
+      "form": "Notice of registered office",
+      "filed": "2024-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1350",
+      "form": "Notice of registered office",
+      "filed": "2024-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1351",
+      "form": "Notice of registered office",
+      "filed": "2024-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1352",
+      "form": "Notice of registered office",
+      "filed": "2024-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 3 Extension"
+    },
+    {
+      "id": "S1353",
+      "form": "Accounts",
+      "filed": "2025-10-24",
+      "financial_year": "2024-25",
+      "unit": "lakhs",
+      "revenue": 2349.17,
+      "profit": 206.73
+    },
+    {
+      "id": "S1354",
+      "form": "Annual return",
+      "filed": "2025-11-23",
+      "financial_year": "2024-25",
+      "shareholders": 15
+    },
+    {
+      "id": "S1355",
+      "form": "Notice of registered office",
+      "filed": "2025-12-03",
+      "financial_year": null,
+      "name": "Unit 1, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1356",
+      "form": "Notice of registered office",
+      "filed": "2025-12-07",
+      "financial_year": null,
+      "name": "Unit 2, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1357",
+      "form": "Notice of registered office",
+      "filed": "2025-12-11",
+      "financial_year": null,
+      "name": "Unit 3, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1358",
+      "form": "Notice of registered office",
+      "filed": "2025-12-15",
+      "financial_year": null,
+      "name": "Unit 4, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1359",
+      "form": "Notice of registered office",
+      "filed": "2025-12-19",
+      "financial_year": null,
+      "name": "Unit 5, Industrial Estate Phase 0 Extension"
+    },
+    {
+      "id": "S1360",
+      "form": "Notice of registered office",
+      "filed": "2025-12-23",
+      "financial_year": null,
+      "name": "Unit 6, Industrial Estate Phase 0 Extension"
+    }
+  ]
+}

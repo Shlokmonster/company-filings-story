@@ -1,0 +1,70 @@
+{
+  "company": "Neelam Coffee Works Private Limited",
+  "filings": [
+    {
+      "id": "S1001",
+      "form": "Incorporation",
+      "filed": "2017-04-03",
+      "financial_year": null,
+      "directors": [
+        "Neelam Barua"
+      ],
+      "capital_inr": 500000
+    },
+    {
+      "id": "S1002",
+      "form": "Accounts",
+      "filed": "2018-10-27",
+      "financial_year": "2017-18",
+      "unit": "lakhs",
+      "revenue": 142.5,
+      "profit": 11.2
+    },
+    {
+      "id": "S1003",
+      "form": "Annual return",
+      "filed": "2018-11-16",
+      "financial_year": "2017-18",
+      "shareholders": 1
+    },
+    {
+      "id": "S1004",
+      "form": "Accounts",
+      "filed": "2019-10-28",
+      "financial_year": "2018-19",
+      "unit": "lakhs",
+      "revenue": 268,
+      "profit": 24.6
+    },
+    {
+      "id": "S1005",
+      "form": "Annual return",
+      "filed": "2019-11-17",
+      "financial_year": "2018-19",
+      "shareholders": 1
+    },
+    {
+      "id": "S1006",
+      "form": "Loan registered",
+      "filed": "2020-07-14",
+      "financial_year": null,
+      "lender": "Sample Bank",
+      "amount_inr": 6000000
+    },
+    {
+      "id": "S1007",
+      "form": "Accounts",
+      "filed": "2020-10-29",
+      "financial_year": "2019-20",
+      "unit": "lakhs",
+      "revenue": 311.4,
+      "profit": 19.8
+    },
+    {
+      "id": "S1008",
+      "form": "Annual return",
+      "filed": "2020-11-18",
+      "financial_year": "2019-20",
+      "shareholders": 1
+    },
+ 
