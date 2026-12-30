@@ -40,7 +40,7 @@ export function writePages(company: Company, findings: Finding[]): Page[] {
     if (year.figures) return [writeYear(company, findings, i)]
     const isFirstOfRun = !!years[i - 1]?.figures
     const run = years.slice(i, i + years.slice(i).findIndex((y) => y.figures))
-    return isFirstOfRun ? [writeMissing(run)] : []
+    return isFirstOfRun ? [writeMissing(run, findings)] : []
   })
 }
 
@@ -86,12 +86,19 @@ function writeStamps(events: Filing[], findings: Finding[]): Stamp[] {
 }
 
 /** A gap in the book. We say what we do know about it, and guess nothing. */
-function writeMissing(years: Year[]): Page {
+function writeMissing(years: Year[], findings: Finding[]): Page {
   const names = yearSpan(years.map((y) => y.start))
   const one = years.length === 1
   const events = years.flatMap((y) => y.events)
   const known = boardChange(events) ?? events.map(happened).find((text) => text !== null)
-  const blank = `No accounts for ${one ? "this year" : names} were in the papers, so we left ${one ? "it" : "them"} blank.`
+  const unread = findings.some(
+    (f) => f.rule === "missing years" && f.years.includes(years[0].start) && f.unread.length > 0,
+  )
+  const blank = !one
+    ? `No accounts ${unread ? "we can read " : ""}for ${names} were in the papers, so we left them blank.`
+    : unread
+      ? "The accounts for this year can’t be read, so we left it blank."
+      : "No accounts for this year were in the papers, so we left it blank."
   return {
     id: yearName(years[0].start),
     years: years.map((y) => yearName(y.start)),

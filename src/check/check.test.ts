@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest"
 import ours from "@/data/filings.json?raw"
 import { read } from "@/read/read"
-import { accounts, annualReturn, filingsOf, loan, repaid, start } from "@/testing/make"
+import { accounts, annualReturn, fileOf, filingsOf, loan, repaid, start } from "@/testing/make"
 import { check, type Finding } from "./check"
 
 type RuleName = Finding["rule"]
@@ -161,6 +161,16 @@ describe("missing years", () => {
   it("gives one finding for each run of years", () => {
     expect(years(...[2010, 2013, 2014, 2016].map((y) => accounts(y, 50)))).toEqual([[2011, 2012], [2015]])
   })
+  it("knows which accounts are in the file but can't be read", () => {
+    const broken = accounts(2011, 50, { unit: "thousands" })
+    const file = read(fileOf(accounts(2010, 50), broken, accounts(2013, 50), accounts(2015, 50)))
+    if (!file.ok) throw new Error(file.problem.kind)
+    const gaps = check(file.filings, file.unread).filter((f) => f.rule === "missing years")
+    expect(gaps.map((g) => [g.years, g.unread.map((u) => u.id)])).toEqual([
+      [[2011, 2012], [broken.id]],
+      [[2014], []],
+    ])
+  })
   it("starts counting when the company begins", () => {
     expect(years(start("2014-06-01"), accounts(2016, 50))).toEqual([[2014, 2015]])
   })
@@ -216,6 +226,6 @@ describe("out of order", () => {
 })
 
 it("reports the filings that couldn't be read", () => {
-  const unread = { at: 3, id: "S9", form: null, why: "There is no form name.", raw: {} }
+  const unread = { at: 3, id: "S9", form: null, accountsFor: null, why: "There is no form name.", raw: {} }
   expect(check([], [unread])).toEqual([{ rule: "unreadable", filings: [unread] }])
 })

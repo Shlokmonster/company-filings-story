@@ -84,6 +84,8 @@ export interface Unread {
   at: number
   id: string | null
   form: string | null
+  /** The financial year it should hold the accounts of, if at least that can be read. */
+  accountsFor: number | null
   why: string
   raw: unknown
 }

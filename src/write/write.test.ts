@@ -162,6 +162,19 @@ describe("other companies", () => {
       "A ₹5\u00a0lakh loan arrives in May. Sales double. The ₹5\u00a0lakh loan is paid back in February.",
     )
   })
+  it("has accounts that can't be read", () => {
+    const { pages, checks } = storyOf(
+      fileOf(accounts(2018, 400), accounts(2019, 430, { revenue: "not given" }), accounts(2020, 470)),
+    )
+    expect(pages[1]).toMatchObject({
+      headline: "This page is missing.",
+      text: "The accounts for this year can’t be read, so we left it blank.",
+    })
+    const note = checks.open.find((n) => n.title === "2019-20 has no accounts we can read")
+    expect(note?.why).toMatch(
+      /^T\d+ should hold the accounts for April 2019 to March 2020\. The revenue isn’t a number\./,
+    )
+  })
   it("had a unit that was too big", () => {
     const story = storyOf(
       fileOf(accounts(2013, 355), accounts(2014, 410, { unit: "crores" }), accounts(2015, 470)),

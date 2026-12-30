@@ -33,7 +33,7 @@ export type Finding =
   | Unreadable
 
 /** Every rule looks at all the filings on its own. To add a check, write a rule and add it to this list. */
-const RULES: ((filings: Filing[]) => Finding[])[] = [
+const RULES: ((filings: Filing[], unread: Unread[]) => Finding[])[] = [
   wrongUnit,
   filedAgain,
   copies,
@@ -49,6 +49,6 @@ const RULES: ((filings: Filing[]) => Finding[])[] = [
 
 /** Step 2. Looks for problems. It changes nothing: it only says what it found. */
 export function check(filings: Filing[], unread: Unread[] = []): Finding[] {
-  const found = RULES.flatMap((rule) => rule(filings))
+  const found = RULES.flatMap((rule) => rule(filings, unread))
   return unread.length ? [...found, { rule: "unreadable", filings: unread }] : found
 }

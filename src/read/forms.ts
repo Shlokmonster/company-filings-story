@@ -104,6 +104,11 @@ const isRecord = (v: unknown): v is Record<string, unknown> =>
   typeof v === "object" && v !== null && !Array.isArray(v)
 const knownForm = (name: string): name is keyof typeof FORMS => Object.hasOwn(FORMS, name)
 
+function accountsFor({ form, financial_year: year }: Record<string, unknown>): number | null {
+  const isAccounts = typeof form === "string" && form.trim().toLowerCase() === "accounts"
+  return isAccounts && typeof year === "string" ? readFinancialYear(year.trim()) : null
+}
+
 /** Reads one filing. It either comes back whole, or as a line we couldn't read with the reason why. */
 export function readFiling(raw: unknown, at: number): { filing: Filing } | { unread: Unread } {
   const say = (v: unknown) => (typeof v === "string" || typeof v === "number" ? String(v) : null)
@@ -112,6 +117,7 @@ export function readFiling(raw: unknown, at: number): { filing: Filing } | { unr
       at,
       id: isRecord(raw) ? say(raw.id) : null,
       form: isRecord(raw) ? say(raw.form) : null,
+      accountsFor: isRecord(raw) ? accountsFor(raw) : null,
       why,
       raw,
     },
