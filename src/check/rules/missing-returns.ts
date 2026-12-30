@@ -1,4 +1,4 @@
-import type { AnnualReturn, Filing } from "@/read/filing"
+import { ofKind, type AnnualReturn, type Filing } from "@/read/filing"
 import { accountsInUse, sortCopies } from "../accounts"
 
 export interface MissingReturns {
@@ -12,7 +12,7 @@ export interface MissingReturns {
 export function missingReturns(filings: Filing[]): MissingReturns[] {
   const accounts = accountsInUse(filings)
   if (!accounts.length) return []
-  const returns = sortCopies(filings).first.filter((f) => f.kind === "return")
+  const returns = ofKind(sortCopies(filings).first, "return")
   const have = new Map(returns.map((f) => [f.year, f]))
   const missing: number[] = []
   for (let year = accounts[0].year; year <= accounts.at(-1)!.year; year++)

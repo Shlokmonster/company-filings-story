@@ -50,19 +50,34 @@ export interface Shares extends Common {
   raised: number
 }
 export interface Loan extends Common {
-  kind: "loan" | "repaid"
+  kind: "loan"
   lender: string
   amount: number
 }
-export interface Director extends Common {
-  kind: "joined" | "left"
+export interface Repayment extends Common {
+  kind: "repaid"
+  lender: string
+  amount: number
+}
+export interface DirectorJoined extends Common {
+  kind: "joined"
+  name: string
+}
+export interface DirectorLeft extends Common {
+  kind: "left"
   name: string
 }
 /** A form this page doesn't know. It stays in the list of filings, but the story can't use it. */
 export interface Other extends Common {
   kind: "other"
 }
-export type Filing = Start | Accounts | AnnualReturn | Shares | Loan | Director | Other
+export type Filing =
+  Start | Accounts | AnnualReturn | Shares | Loan | Repayment | DirectorJoined | DirectorLeft | Other
+
+export type FilingOf<K extends Filing["kind"]> = Extract<Filing, { kind: K }>
+/** Only the filings of one kind. */
+export const ofKind = <K extends Filing["kind"]>(filings: Filing[], kind: K) =>
+  filings.filter((f): f is FilingOf<K> => f.kind === kind)
 
 /** A line in the file that couldn't be read, and why, in plain words. */
 export interface Unread {

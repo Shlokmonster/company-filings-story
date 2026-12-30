@@ -1,4 +1,4 @@
-import type { Accounts, Filing } from "@/read/filing"
+import { ofKind, type Accounts, type Filing } from "@/read/filing"
 
 /** What a filing says, without its number and its date. */
 function factsOf(f: Filing): string {
@@ -49,7 +49,7 @@ const byFilingDay = (a: Filing, b: Filing) => (a.filed < b.filed ? -1 : a.filed 
 /** Every version of the accounts for each year, oldest version first. Copies are left out. */
 export function accountsByYear(filings: Filing[]): Map<number, Accounts[]> {
   const years = new Map<number, Accounts[]>()
-  const accounts = sortCopies(filings).first.filter((f) => f.kind === "accounts")
+  const accounts = ofKind(sortCopies(filings).first, "accounts")
   for (const f of accounts.sort((a, b) => a.year - b.year || byFilingDay(a, b)))
     years.set(f.year, [...(years.get(f.year) ?? []), f])
   return years

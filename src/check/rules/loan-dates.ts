@@ -1,11 +1,11 @@
 import type { Day } from "@/read/day"
-import type { Filing, Loan } from "@/read/filing"
+import { ofKind, type Filing, type Loan, type Repayment } from "@/read/filing"
 import { sortCopies } from "../accounts"
 import { neighbours, numberOrder } from "../number-order"
 
 export interface LoanDate {
   rule: "loan date"
-  repaid: Loan
+  repaid: Repayment
   /** The loan it paid back. Nothing if that loan was never registered. */
   loan: Loan | null
   /** Its number falls between the numbers of these two filings, so its real date probably does too. */
@@ -17,9 +17,8 @@ export interface LoanDate {
 /** Finds loans that were paid back before they began, or that nobody ever registered. */
 export function loanDates(filings: Filing[]): LoanDate[] {
   const papers = sortCopies(filings).first
-  const loans = papers.filter((f) => f.kind === "loan") as Loan[]
-  const open = [...loans]
-  return (papers.filter((f) => f.kind === "repaid") as Loan[]).flatMap((repaid) => {
+  const open = ofKind(papers, "loan")
+  return ofKind(papers, "repaid").flatMap((repaid) => {
     const same = (l: Loan) => l.lender === repaid.lender && l.amount === repaid.amount
     // a loan that was running on that day comes first, so two equal loans aren't mixed up
     const loan = open.find((l) => same(l) && l.filed <= repaid.filed) ?? open.find(same) ?? null
@@ -29,7 +28,7 @@ export function loanDates(filings: Filing[]): LoanDate[] {
   })
 }
 
-function likelyDay(repaid: Loan, filings: Filing[]): Pick<LoanDate, "between" | "likely"> {
+function likelyDay(repaid: Repayment, filings: Filing[]): Pick<LoanDate, "between" | "likely"> {
   const order = numberOrder(filings)
   if (!order?.outOfStep.includes(repaid)) return { between: null, likely: null }
   const [before, after] = neighbours(repaid, order.inStep)
