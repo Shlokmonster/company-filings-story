@@ -51,9 +51,11 @@ export function StoryPage({ story, source }: { story: Story; source: Source }) {
   return (
     <>
       {asBook && (
-        <a className="skip" href={linkTo({ view: "page" })}>
-          Read the story as a plain page
-        </a>
+        <nav aria-label="Another way to read this">
+          <a className="skip" href={linkTo({ view: "page" })}>
+            Read the story as a plain page
+          </a>
+        </nav>
       )}
       <TopBar
         name={story.short}

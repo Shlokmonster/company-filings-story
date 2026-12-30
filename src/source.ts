@@ -42,7 +42,7 @@ const MOST_MEGABYTES = 2
 export async function openOwnFile(file: File): Promise<string | null> {
   const megabytes = file.size / 1e6
   if (megabytes > MOST_MEGABYTES)
-    return `This file is ${megabytes.toFixed(1)} MB. This page can open files of up to ${MOST_MEGABYTES} MB.`
+    return `This file is ${+megabytes.toFixed(1)} MB. This page can open files of up to ${MOST_MEGABYTES} MB.`
   try {
     sessionStorage.setItem(KEPT.text, await file.text())
     sessionStorage.setItem(KEPT.name, file.name)

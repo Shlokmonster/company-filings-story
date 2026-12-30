@@ -46,7 +46,8 @@ export function Book({ story, coverWords, view, onView, onReady, onFail, onGo }:
       const ready = await play(story, section.current!, hooks)
       if (gone) return ready.stop()
       book.current = ready
-      if (import.meta.env.DEV) Object.assign(window, { book: ready }) // so the tests can find their way in the story
+      // so the tests can find their way in the story
+      if (import.meta.env.MODE !== "production") Object.assign(window, { book: ready })
       onReady(ready)
       await window.loader.done()
       lenis?.start()
