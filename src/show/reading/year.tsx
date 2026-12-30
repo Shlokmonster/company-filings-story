@@ -1,5 +1,6 @@
 import type { CSSProperties } from "react"
 import type { Page } from "@/write/story"
+import { Result } from "../parts"
 import { Stamp } from "./stamp"
 
 interface Props {
@@ -29,14 +30,14 @@ export function Year({ page, room, stampsBeside }: Props) {
           <p className="body from-here" data-cut>
             {pen.text}
           </p>
-          <Result page={page} />
+          <Result result={page.result!} />
         </>
       ) : (
         <>
           <p className="amount display">
             {amount} <span className="unit">{unit}</span>
           </p>
-          <Result page={page} />
+          <Result result={page.result!} />
           <p className="body">{page.text}</p>
         </>
       )}
@@ -49,15 +50,5 @@ export function Year({ page, room, stampsBeside }: Props) {
       )}
       {page.margin && <p className="pen note">{page.margin}</p>}
     </section>
-  )
-}
-
-function Result({ page }: { page: Page }) {
-  const { kind, text } = page.result!
-  return (
-    <p className="result">
-      <i className={kind} aria-hidden="true" />
-      {text}
-    </p>
   )
 }

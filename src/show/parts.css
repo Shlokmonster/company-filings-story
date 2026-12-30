@@ -1,0 +1,43 @@
+/* The parts that the 3D book and the page to read have in common */
+.say {
+  font-size: clamp(38px, 5.1vw, 82px);
+  margin-top: 0.34em;
+}
+
+.result {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6em;
+  margin-top: 0.9em;
+  font-size: clamp(17px, 1.4vw, 22px);
+  font-weight: 600;
+}
+.result i {
+  flex: none;
+  width: 2.1em;
+  height: 0.55em;
+  background: linear-gradient(100deg, #d9a650, #f8e4ae 35%, #dcab58 60%, #efcd86);
+  box-shadow: 0 0 0 1px #6b430f40;
+}
+.result i.loss {
+  background: #c8393b;
+}
+.result i.even {
+  background: none;
+  height: 0;
+  border-top: 2px solid;
+}
+
+/* one year in a single line, under the chart */
+.picked {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 28px;
+  margin-top: 26px;
+  padding-top: 16px;
+  border-top: 1px solid #f7ecd94d;
+  font-size: clamp(16px, 1.4vw, 20px);
+}
+.picked b {
+  font-weight: 600;
+}

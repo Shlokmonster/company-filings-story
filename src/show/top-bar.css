@@ -8,18 +8,65 @@
   align-items: baseline;
   gap: 24px;
   padding: 12px max(var(--edge), env(safe-area-inset-right)) 12px max(var(--edge), env(safe-area-inset-left));
-  transition: color 0.4s;
+  pointer-events: none;
+  transition:
+    color 0.4s,
+    opacity 0.35s,
+    visibility 0.35s;
 }
 .bar button {
   background: none;
   border: 0;
   padding: 6px 0;
+  pointer-events: auto;
 }
-.bar.on-cloth {
+.bar.on-dark,
+.bar.on-page,
+.bar.on-ink {
+  padding-block: 22px;
+}
+.bar.on-dark,
+.bar.on-ink {
   color: var(--cream);
-  padding-top: 22px;
+}
+/* on the page of the book, the menu turns from ink into bare paper wherever the violet river runs under it */
+.bar.on-page {
+  --bare: #000;
+  --wet: #0000;
+  /* the real edge of the ink is ragged. A soft glow of paper keeps a letter readable that lies right across it */
+  --glow: rgb(247 236 217 / calc(var(--day, 1) * 0.8));
+}
+.bar.on-ink {
+  --bare: #0000;
+  --wet: #000;
+  --glow: #2b0c63;
+  z-index: 31;
+}
+.bar.on-page,
+.bar.on-ink {
+  --river: linear-gradient(
+    90deg,
+    var(--bare) var(--ink-from, 0px),
+    var(--wet) 0 var(--gold-from, 0px),
+    var(--bare) 0 var(--gold-to, 0px),
+    var(--wet) 0 var(--ink-to, 0px),
+    var(--bare) 0
+  );
+  text-shadow:
+    0 0 1.5px var(--glow),
+    0 0 4px var(--glow);
+  -webkit-mask-image: var(--river);
+  mask-image: var(--river);
+}
+.bar.on-ink button {
+  pointer-events: none;
+}
+.bar.away {
+  opacity: 0;
+  visibility: hidden;
 }
 .bar.on-paper {
+  pointer-events: auto;
   background: var(--paper);
   box-shadow: 0 1px 0 var(--rule);
 }
@@ -31,6 +78,21 @@
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+/* only shows up for someone who uses the keyboard */
+.skip {
+  position: fixed;
+  left: 50%;
+  top: 8px;
+  z-index: 70;
+  translate: -50% -200%;
+  padding: 10px 18px;
+  background: var(--cream);
+  color: var(--ink);
+  font-weight: 600;
+}
+.skip:focus {
+  translate: -50% 0;
 }
 .bar nav {
   display: flex;
@@ -46,12 +108,16 @@
 .bar nav button:hover {
   background-size: 100% 1px;
 }
+@media (max-width: 560px), (max-height: 480px) {
+  .bar.on-dark,
+  .bar.on-page,
+  .bar.on-ink {
+    padding-top: 14px;
+  }
+}
 @media (max-width: 560px) {
   .bar {
     gap: 18px;
-  }
-  .bar.on-cloth {
-    padding-top: 14px;
   }
   .bar nav {
     gap: 15px;

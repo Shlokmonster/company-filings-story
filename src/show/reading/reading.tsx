@@ -1,16 +1,15 @@
 import { useLayoutEffect, useState, type CSSProperties, type RefObject } from "react"
 import type { Page, Story } from "@/write/story"
+import { MOST_PAGES } from "../can-play"
 import { Chart } from "./chart"
 import { Cover } from "./cover"
 import { Missing } from "./missing"
 import { Paints } from "./paints"
 import { drawRiver, gapBetween, widthOf, type Stretch } from "./river"
+import { RiverPaths } from "./river-paths"
 import { useSize } from "./use-size"
 import { Year } from "./year"
 import "./reading.css"
-
-/** With more years than this, each year gets a line instead of a page. */
-export const MOST_PAGES = 12
 
 /**
  * The story as an ordinary page, for reading without the 3D book.
@@ -105,14 +104,6 @@ function River({ article, pages, bed, height }: RiverProps) {
     </svg>
   )
 }
-
-export const RiverPaths = ({ ink, gold, red }: ReturnType<typeof drawRiver>) => (
-  <>
-    <path className="ink" d={ink} />
-    <path className="gold" d={gold} />
-    <path className="red" d={red} />
-  </>
-)
 
 /** Looks up where each year is on the page, and how wide the ink must be there. */
 function stretchesOf(article: HTMLElement, pages: Page[], bed: Bed): Stretch[] {

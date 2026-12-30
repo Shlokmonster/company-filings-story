@@ -11,3 +11,8 @@
   max-width: 11em;
   color: #f6d59a;
 }
+.ways {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 32px;
+}

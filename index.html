@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="loading">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
@@ -10,10 +10,174 @@
     />
     <meta name="theme-color" content="#8c1618" />
     <link rel="icon" href="/icon.svg" />
+    <style>
+      /* The loader needs nothing but this page: the red cover of the book, and a thread that sews it */
+      html.loading,
+      html.loading body {
+        height: 100%;
+        overflow: hidden;
+        background: #8c1618;
+      }
+      #loader {
+        position: fixed;
+        inset: 0 0 auto;
+        height: 100vh;
+        height: 100lvh;
+        z-index: 60;
+        overflow: hidden;
+        touch-action: none;
+        color: #f7ecd9;
+        font:
+          400 clamp(16px, 1.2vw, 19px)/1.4 Hanken,
+          system-ui,
+          sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      #loader p {
+        margin: 0;
+        text-wrap: balance;
+      }
+      #loader .cloth,
+      #loader svg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+      }
+      #loader .cloth {
+        background:
+          radial-gradient(60% 80% at 42% 44%, #a91515, #a9151500),
+          linear-gradient(90deg, #820e0f, #9a1212 45%, #8b1010);
+      }
+      #loader .foot {
+        position: absolute;
+        inset: auto 0 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        gap: 24px;
+        padding: 0 clamp(20px, 3.4vw, 52px) clamp(26px, 4.4vh, 46px);
+      }
+      #loader .percent {
+        padding: 8px 0;
+        font-weight: 600;
+        white-space: nowrap;
+        font-variant-numeric: tabular-nums;
+      }
+      #loader .stuck {
+        position: absolute;
+        inset: 0;
+        display: none;
+        place-content: center;
+        justify-items: center;
+        gap: 20px;
+        padding: 24px;
+        text-align: center;
+        font-size: 20px;
+      }
+      #loader .stuck button {
+        font: inherit;
+        font-weight: 600;
+        color: inherit;
+        background: none;
+        border: 1.5px solid;
+        padding: 12px 22px;
+        cursor: pointer;
+      }
+      #loader.failed .stuck {
+        display: grid;
+      }
+      #loader.failed .foot {
+        display: none;
+      }
+      #loader.sewn,
+      #loader.skipped {
+        pointer-events: none;
+      }
+      #loader.skipped {
+        opacity: 0;
+        transition: opacity 0.3s;
+      }
+      #loader.sewn .foot {
+        opacity: 0;
+        transition: opacity 0.45s;
+      }
+      #loader.sewn .cloth {
+        opacity: 0;
+        transition: opacity 0.9s 0.1s;
+      }
+      #loader.sewn svg {
+        opacity: 0;
+        transition: opacity 0.4s 0.95s;
+      }
+      /* a phone's own toolbar covers the bottom of the page at first */
+      @supports (height: 1svh) {
+        #loader .foot {
+          bottom: calc(100lvh - 100svh);
+        }
+      }
+      @media (max-aspect-ratio: 95/100) {
+        #loader .cloth {
+          background: linear-gradient(#a21414, #991212 50%, #6c0b0c);
+        }
+      }
+      @media (max-width: 560px) {
+        #loader {
+          font-size: 15.5px;
+        }
+        #loader .foot {
+          padding-bottom: 22px;
+        }
+        #loader .foot p:first-child {
+          max-width: 12.5em;
+        }
+      }
+      @media (max-height: 480px) {
+        #loader .foot {
+          padding-bottom: 14px;
+        }
+      }
+    </style>
   </head>
   <body>
+    <div
+      id="loader"
+      role="progressbar"
+      aria-label="Opening the book"
+      aria-valuemin="0"
+      aria-valuemax="100"
+      aria-valuenow="0"
+    >
+      <div class="cloth"></div>
+      <svg aria-hidden="true">
+        <clipPath id="sewn"><rect width="0" height="0" /></clipPath>
+        <path clip-path="url(#sewn)" fill="none" stroke="#f3e2c2" stroke-linecap="round" />
+      </svg>
+      <div class="foot">
+        <p>A company’s story, told from its filings</p>
+        <p class="percent">Loading <span>0%</span></p>
+      </div>
+      <div class="stuck">
+        <p>The page didn’t finish loading.<br />Please check your connection.</p>
+        <button type="button">Try again</button>
+      </div>
+    </div>
+    <noscript>
+      <p
+        style="
+          position: fixed;
+          z-index: 70;
+          inset: 40% 24px auto;
+          text-align: center;
+          color: #f7ecd9;
+          font: 20px/1.4 system-ui;
+        "
+      >
+        This story is drawn with JavaScript. Please turn it on to read it.
+      </p>
+    </noscript>
+    <!-- loader script -->
     <div id="root"></div>
-    <noscript>This story is drawn with JavaScript. Please turn it on to read it.</noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

@@ -1,7 +1,8 @@
 import { useState, type PointerEvent } from "react"
 import { money } from "@/write/words"
 import type { Page } from "@/write/story"
-import { RiverPaths } from "./reading"
+import { Picked } from "../parts"
+import { RiverPaths } from "./river-paths"
 import { drawRiver, gapBetween, widthOf } from "./river"
 import { line, tornEdge, type Point } from "./shapes"
 import { useSize } from "./use-size"
@@ -17,7 +18,6 @@ export function Chart({ pages }: { pages: Page[] }) {
   const across = lying ? 320 : width * 0.52
   // with many years there is only room to name some of them
   const crowded = count > (lying ? 12 : 16)
-  const page = pages[pick]
   return (
     <section id="chart" className={lying ? "chart lying" : "chart"}>
       <h2 className="display">It was a chart all along.</h2>
@@ -32,14 +32,7 @@ export function Chart({ pages }: { pages: Page[] }) {
           )}
         </ol>
       </div>
-      {crowded && (
-        <p className="picked" aria-live="polite">
-          <b>{page.name}</b>
-          <span>{page.figures ? `Revenue ${money(page.figures.revenue)}` : "No accounts"}</span>
-          {page.result && <span>{page.result.text}</span>}
-          {page.source && <span>{page.source}</span>}
-        </p>
-      )}
+      {crowded && <Picked page={pages[pick]} />}
     </section>
   )
 }

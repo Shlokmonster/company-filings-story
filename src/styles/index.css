@@ -28,6 +28,12 @@
   --ring: var(--violet);
   --secondary: #efe5d2;
 }
+/* the pictures wait until the loader has gone, so the story itself arrives first */
+.loading {
+  --paper: #f9eeda;
+  --cloth: #8c1618;
+  --desk: #1d1210;
+}
 @supports (height: 1svh) {
   :root {
     --safe: calc(100lvh - 100svh);
