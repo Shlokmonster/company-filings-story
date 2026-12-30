@@ -1,5 +1,4 @@
 import * as THREE from "three"
-import { clamp, mix } from "../curves"
 import type { Shot } from "./camera"
 import type { CoverSize } from "./cover"
 import type { Folds } from "./folds"
@@ -40,7 +39,7 @@ export class BookScene {
   private readonly shadow = makeDeskUniforms()
   private book = new THREE.Group()
   private lid = new THREE.Group()
-  private tear: Span | null = null
+  private hole: Span | null = null
 
   private layout!: Layout
   private folds!: Folds
@@ -80,7 +79,6 @@ export class BookScene {
     this.folds = folds
     this.lens = lens
     this.size = size
-    this.tear = layout.tear
     const { light, page, cover, shadow } = this
     const { small, drop, years, wrong } = layout
     light.pageWidth.value = layout.width
@@ -152,8 +150,8 @@ export class BookScene {
   compile = () => this.renderer.compileAsync(this.scene, this.lens.camera)
 
   /** Puts the camera, the lid, the folds and the light where this shot wants them. */
-  set({ pose, lid, shown, fold, lamp, daylight, charting }: Shot) {
-    const { light, page, folds, layout, lens } = this
+  set({ pose, lid, shown, hole, fold, lamp, daylight }: Shot) {
+    const { light, page, folds, lens } = this
     folds.amount = fold
     lens.aim(pose)
     this.lid.rotation.x = -lid
@@ -165,24 +163,14 @@ export class BookScene {
     // things close to the lens and far behind the page get blurred, but only when the camera leans
     const blur = pose.lean > 0.01 ? (fold > 0 ? 4 : 22) * Math.sin(pose.lean) : 0
     light.focus.value.set(lens.distance / pose.zoom, blur)
-
-    // in the chart the hole is as wide as the missing year
-    if (layout.tear) {
-      const year = layout.years[layout.gap]
-      const open = clamp(charting / 0.12)
-      const stub = layout.yearLength * 0.03
-      this.tear = {
-        from: mix(layout.tear.from, year.from + stub, open),
-        to: mix(layout.tear.to, year.to - stub, open),
-      }
-    }
-    light.tornFrom.value = this.tear?.from ?? 1e7
-    light.tornTo.value = this.tear?.to ?? 1e7
+    this.hole = hole
+    light.tornFrom.value = hole?.from ?? 1e7
+    light.tornTo.value = hole?.to ?? 1e7
   }
 
   /** Bends the paper at its folds, and works out where its shadow falls. */
   private bend() {
-    const { folds, layout, tear } = this
+    const { folds, layout, hole } = this
     const { angle, foldAt, shown } = this.page
     angle.value.fill(folds.angle)
     for (let k = 0; k < folds.count; k++) foldAt.value[k] = folds.squeeze(folds.first + k * folds.length)
@@ -190,13 +178,13 @@ export class BookScene {
 
     const from = folds.squeeze(shown.value.x)
     const to = folds.squeeze(Math.min(shown.value.y, layout.length))
-    const holeFrom = tear ? Math.min(to, folds.squeeze(tear.from + 20)) : to
-    const holeTo = tear && shown.value.y >= tear.to ? Math.max(from, folds.squeeze(tear.to - 10)) : to
+    const holeFrom = hole ? Math.min(to, folds.squeeze(hole.from + 20)) : to
+    const holeTo = hole && shown.value.y >= hole.to ? Math.max(from, folds.squeeze(hole.to - 10)) : to
     this.shadow.footprint.value.set(from, to, holeFrom, holeTo)
   }
 
   draw(time: number) {
-    const { layout, folds, lens, tear, page } = this
+    const { layout, folds, lens, hole, page } = this
     const { pose } = lens
     this.light.time.value = time
     this.bend()
@@ -210,7 +198,7 @@ export class BookScene {
     const { x: from, y: to } = page.shown.value
     const flat = pose.lean < 1e-4 && folds.amount === 0 && pose.zoom > 0.999
     const inPaper = top > from + 40 && bottom < Math.min(to, layout.length) - 40
-    const atHole = !!tear && bottom > tear.from - 160 && top < tear.to + 160
+    const atHole = !!hole && bottom > hole.from - 160 && top < hole.to + 160
     this.desk.visible = !(flat && inPaper && !atHole)
     this.book.visible = folds.amount === 0 && pose.y < folds.length + reach * 1.6
     for (const { mesh, soaked, written, box } of this.words.values()) {

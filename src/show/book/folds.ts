@@ -13,10 +13,14 @@ export class Folds {
   /** How steep the folds stand when they are folded all the way, in radians. */
   steep = 1.1
 
-  constructor({ years, yearLength, length }: Layout) {
+  constructor({ years, yearLength, length, lying }: Layout) {
     this.length = yearLength / 2
     const story = years[0].from
-    this.first = story - Math.ceil(story / this.length) * this.length
+    let before = Math.ceil(story / this.length)
+    // An upright chart only shows every second fold. With an even number of folds before the first year,
+    // that is the second half of each year, where the ink has its exact width
+    if (!lying && before % 2) before++
+    this.first = story - before * this.length
     this.count = Math.ceil((length - this.first) / this.length)
     this.middle = (story + length) / 2
   }

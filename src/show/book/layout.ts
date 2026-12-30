@@ -25,6 +25,8 @@ export interface Layout {
   width: number
   height: number
   small: boolean
+  /** On a wide screen the chart at the end runs from left to right, on an upright one from top to bottom. */
+  lying: boolean
   /** Words fade away between these two heights of the screen, so they never run through the menu. */
   menu: Span
   /** Paper that sticks out of view on each side. */
@@ -93,6 +95,7 @@ export function makeLayout(pages: Page[], width: number, height: number, scale: 
     height,
     small,
     menu: width <= 560 || height <= 480 ? { from: 42, to: 72 } : { from: 54, to: 90 },
+    lying: width > height * 0.95,
     margin: Math.round(width * 0.035) + 12,
     yearLength,
     length: years.at(-1)!.to + later,

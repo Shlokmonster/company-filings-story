@@ -160,7 +160,7 @@ export class Player {
 
     this.hooks.onPlaced(placed)
     this.section.style.height = `${camera.ends + height}px`
-    const overlay = new Overlay(this.stage, layout, placed, camera, folds, lens, scene)
+    const overlay = new Overlay(this.stage, layout, placed, folds, lens, scene)
     const findAgain = before && bookmark(this.at, before)
     this.stand = { layout, placed, cover, folds, lens, camera, overlay }
     this.moves = new Moves(scene, layout, camera)

@@ -11,8 +11,9 @@ export interface Shot {
   pose: Pose
   /** How far the lid is open, in radians. */
   lid: number
-  /** The part of the long page that is on the desk. */
+  /** The part of the long page that is on the desk, and the hole where a page is missing. */
   shown: Span
+  hole: Span | null
   /** How far the page is folded, from 0 to 1. */
   fold: number
   /** 1 is a bright morning, 0 is night with only the lamp on. */
@@ -26,6 +27,8 @@ export interface Shot {
 
 const LID_OPEN = 3.06
 const QUARTER_TURN = Math.PI / 2
+/** In the chart, the torn edges reach this far into a missing year. */
+const STUB = 0.03
 
 /** Turns how far someone has scrolled into where the camera is. */
 export class Camera {
@@ -35,12 +38,12 @@ export class Camera {
   readonly penTo: number
   readonly lifts: number
   readonly ends: number
-  /** On a wide screen the chart runs from left to right, on a phone from top to bottom. */
-  readonly lying: boolean
   private readonly firstView: number
   private readonly penView: number
   private readonly lastView: number
-  private readonly chart: { x: number; y: number; zoom: number; lean: number }
+  private readonly chart: Pose
+  /** Where the page before a missing year ends in the chart. */
+  private readonly tornAt: number
 
   constructor(
     private layout: Layout,
@@ -51,9 +54,8 @@ export class Camera {
     /** The strip at the bottom that a phone's own toolbar can cover. */
     private toolbar: number,
   ) {
-    const { width: W, height: H, small, length } = layout
+    const { height: H, small, length } = layout
     const { pen } = placed
-    this.lying = W > H * 0.95
     this.firstView = H * 0.5
     this.lastView = length - H * 0.5
     // while the pen writes, the year above the number stays in view too
@@ -67,6 +69,8 @@ export class Camera {
     this.lifts = this.opened + this.lastView - this.firstView + hold
     this.ends = this.lifts + H * 2.85
     this.chart = this.findChart(lens)
+    this.tornAt = this.findTornEdge(lens)
+    folds.amount = 0
   }
 
   /** The point of the page in the middle of the screen at this scroll height. The page waits while the pen writes. */
@@ -107,6 +111,7 @@ export class Camera {
       },
       lid: ease(progress(0.44, 0.84, t)) * LID_OPEN,
       shown: { from: 0, to: mix(fold - 1, length, unrolled) },
+      hole: this.layout.tear,
       fold: 0,
       daylight: mix(0.34, 1, ease(progress(0.5, 0.95, t))),
       lamp: {
@@ -146,6 +151,7 @@ export class Camera {
       },
       lid: LID_OPEN,
       shown: { from: 0, to: length + H * 9 },
+      hole: this.layout.tear,
       fold: 0,
       daylight: Math.min(1 - 0.22 * this.loss(y), 1 - 0.55 * missing, 1 - 0.8 * dusk),
       lamp: dusk
@@ -177,14 +183,18 @@ export class Camera {
       part: "chart",
       pose: {
         x: mix(W / 2, this.chart.x, fold),
-        y: mix(last, this.chart.y, ease(progress(0.05, 0.8, t))),
+        y: mix(last, this.chart.y, ease(progress(0, 0.8, t))),
         zoom: zoomBetween(1, this.chart.zoom, ease(progress(0, 0.62, t))),
         lean: this.chart.lean * ease(progress(0.15, 0.95, t)),
-        turn: this.lying ? -QUARTER_TURN * ease(progress(0.08, 0.8, t)) : 0,
+        turn: this.chart.turn * ease(progress(0.08, 0.8, t)),
       },
       lid: LID_OPEN,
-      // the first page, before the first year, isn't part of the chart
-      shown: { from: mix(0, years[0].from - 3, progress(0.02, 0.06, t)), to: length + H * 9 },
+      // the first page, before the first year, isn't part of the chart, and neither is the blank paper at the end
+      shown: {
+        from: mix(0, years[0].from - 3, progress(0.02, 0.06, t)),
+        to: mix(length + H, years.at(-1)!.to, fold),
+      },
+      hole: this.widerHole(clamp(t / 0.12), fold),
       fold,
       daylight: 1 - 0.2 * fold,
       lamp: { x: W / 2, y: this.folds.middle, size: (Math.max(W, H) * 0.67) / this.chart.zoom },
@@ -199,7 +209,7 @@ export class Camera {
     const { width: W, height: H } = this.layout
     const low = H - this.toolbar
     if (H < 480) return { left: W * 0.06, right: W * 0.94, top: 100, bottom: low - 92 }
-    if (!this.lying)
+    if (!this.layout.lying)
       return {
         left: W * 0.31,
         right: W * 0.965,
@@ -211,9 +221,9 @@ export class Camera {
   }
 
   /** Looks at the folded page through the real camera, and moves the camera until the page fills its room. */
-  private findChart(lens: Lens) {
-    const { width: W, margin, years } = this.layout
-    const { folds, lying } = this
+  private findChart(lens: Lens): Pose {
+    const { width: W, margin, years, lying } = this.layout
+    const { folds } = this
     const room = this.chartRoom()
     const [wide, tall] = [room.right - room.left, room.bottom - room.top]
     const pose: Pose = {
@@ -252,7 +262,34 @@ export class Camera {
       }
     }
     folds.steep = Math.acos(flat)
-    folds.amount = 0
+    lens.aim(pose)
     return pose
+  }
+
+  /**
+   * On an upright screen every fold covers the lower half of the one behind it. Nothing covers the page before a
+   * missing year, so its torn edge moves up to where the next fold would have been. Or its ink would stand next
+   * to the word "Missing".
+   */
+  private findTornEdge(lens: Lens): number {
+    const { years, gap, yearLength, lying } = this.layout
+    if (gap < 0) return 0
+    const { length, ridge } = this.folds
+    const end = years[gap].from
+    if (lying) return end + yearLength * STUB
+    const nextFold = lens.project(0, end + length, ridge).y
+    let y = end - length
+    while (y < end && lens.project(0, y, (ridge * (end - y)) / length).y < nextFold) y += length / 200
+    return y
+  }
+  /** In the chart the hole is as wide as the missing year. */
+  private widerHole(open: number, fold: number): Span | null {
+    const { tear, years, gap, yearLength } = this.layout
+    if (!tear) return null
+    const stub = yearLength * STUB
+    return {
+      from: mix(mix(tear.from, years[gap].from + stub, open), this.tornAt, fold),
+      to: mix(tear.to, years[gap].to - stub, open),
+    }
   }
 }

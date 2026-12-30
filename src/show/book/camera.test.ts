@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs"
 import { describe, expect, it } from "vitest"
 import { tell } from "@/tell"
+import { mix } from "../curves"
 import { Camera } from "./camera"
 import { measureCover } from "./cover"
 import { Folds } from "./folds"
@@ -51,6 +52,41 @@ describe("the camera", () => {
         ]
         expect(Math.max(...moved), `at ${scroll} on ${width}x${height}`).toBeLessThan(0.05)
         before = pose
+      }
+    }
+  })
+
+  it("never shows the end of the paper while it rises", () => {
+    for (const [width, height] of SCREENS) {
+      const { camera, layout } = ours(width, height)
+      for (let part = 0; part < 0.12; part += 0.01) {
+        const { pose } = camera.shot(mix(camera.lifts, camera.ends, part))
+        expect(pose.y + height / 2 / pose.zoom, `${width}x${height} at ${part}`).toBeLessThanOrEqual(
+          layout.length + 0.5,
+        )
+      }
+    }
+  })
+
+  it("shows an empty place in the chart where a year is missing", () => {
+    for (const [width, height] of [...SCREENS, [320, 568], [360, 640], [820, 1180]] as const) {
+      const { camera, layout, folds, lens } = ours(width, height)
+      const { years, gap, yearLength, lying } = layout
+      const { pose, fold, hole } = camera.shot(camera.ends)
+      folds.amount = fold
+      lens.aim(pose)
+      /** Where the ridge in the middle of a year stands on the screen. */
+      const ridge = (year: number) => lens.project(0, years[year].from + yearLength / 2, folds.ridge)
+      const share = (years[gap].from - hole!.from) / (yearLength / 2)
+      const edge = lens.project(0, hole!.from, Math.max(0, share) * folds.ridge)
+
+      const screen = `on ${width}x${height}`
+      if (lying) expect(edge.x, screen).toBeLessThan((ridge(gap - 1).x * 2 + ridge(gap + 1).x) / 3)
+      else {
+        // the page before the gap is as tall as the others, and then there is nothing until the next one
+        const band = ridge(gap - 1).y - ridge(gap - 2).y
+        expect((edge.y - ridge(gap - 1).y) / band, screen).toBeCloseTo(1, 0)
+        expect((ridge(gap + 1).y - edge.y) / band, screen).toBeGreaterThan(0.9)
       }
     }
   })

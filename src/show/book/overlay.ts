@@ -1,5 +1,5 @@
 import { clamp } from "../curves"
-import type { Camera, Shot } from "./camera"
+import type { Shot } from "./camera"
 import type { Folds } from "./folds"
 import { goldEdge, type Cut, type Layout } from "./layout"
 import type { Lens } from "./lens"
@@ -38,7 +38,6 @@ export class Overlay {
     private stage: HTMLElement,
     private layout: Layout,
     placed: Placed,
-    private camera: Camera,
     private folds: Folds,
     private lens: Lens,
     private scene: BookScene,
@@ -102,14 +101,12 @@ export class Overlay {
     setStyle(this.ending, "opacity", shown.toFixed(3))
     setClass(this.stage, "ended", shown > 0.5)
     if (!shown) return
-    const { lens, folds, camera } = this
-    const { margin, years, yearLength, length } = this.layout
-    const { ridge } = folds
-    // every second fold faces the reader. Each year is a band between its own ridge and the next one
-    const facing = Math.round((years[0].from - folds.first) / folds.length) % 2 ? 0 : 0.5
+    const { lens } = this
+    const { margin, years, yearLength, length, lying } = this.layout
+    const { ridge } = this.folds
     this.labels.forEach((el, i) => {
       const { from, to } = years[i]
-      if (camera.lying) {
+      if (lying) {
         const at = lens.project(-margin, (from + to) / 2)
         setStyle(
           el,
@@ -118,7 +115,8 @@ export class Overlay {
         )
         return
       }
-      const low = from + facing * yearLength
+      // the second half of a year faces the reader. It is a band between its own ridge and the next one
+      const low = from + yearLength / 2
       const high = low + yearLength
       const [a, b] = [
         lens.project(-margin, low, ridge),
