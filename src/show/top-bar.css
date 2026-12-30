@@ -108,6 +108,11 @@
 .bar nav button:hover {
   background-size: 100% 1px;
 }
+@media (max-width: 900px) {
+  .to-open {
+    display: none;
+  }
+}
 @media (max-width: 560px), (max-height: 480px) {
   .bar.on-dark,
   .bar.on-page,

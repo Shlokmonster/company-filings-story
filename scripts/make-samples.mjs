@@ -56,6 +56,31 @@ const cafe = asJson("Neelam Coffee Works Private Limited", [
 save("another", cafe)
 save("broken", cafe.slice(0, Math.round(cafe.length * 0.4)))
 
+// ---------------------------------------------------------------- a messy file: four of these can't be read, and one has the wrong unit
+save(
+  "messy",
+  asJson("Kaveri Tiles Private Limited", [
+    other("Incorporation", "2016-06-20", {
+      directors: ["Ritu Menon", "Sandeep Kulkarni"],
+      capital_inr: 300000,
+    }),
+    accounts(2016, "lakhs", 64.2, 2.1),
+    accounts(2017, "lakhs", 118.5, 7.7),
+    annualReturn(2017, 2),
+    accounts(2018, "lakhs", "not given", 9.4),
+    accounts(2019, "lakhs", 171.3, 10.8),
+    annualReturn(2019, 2),
+    other("Loan registered", "2021-13-40", { lender: "Sample Bank", amount_inr: 2500000 }),
+    accounts(2020, "thousands", 15210, -640),
+    accounts(2020, "lakhs", 152.1, -6.4, { filed: "2022-03-09", note: "Revised" }),
+    accounts(2021, "lakhs", 236.8, 15.2),
+    filing(undefined, "2023-08-02", { name: "Ritu Menon" }),
+    accounts(2022, "lakhs", 3.02, 0.21),
+    accounts(2023, "lakhs", 388.4, 27.9),
+    annualReturn(2023, 5),
+  ]),
+)
+
 // ---------------------------------------------------------------- forty-five years, with very long names
 const PEOPLE = [
   "Venkataramana Subrahmanyam Lakshminarayanan",

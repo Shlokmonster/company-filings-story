@@ -1,0 +1,132 @@
+{
+  "company": "Kaveri Tiles Private Limited",
+  "filings": [
+    {
+      "id": "S1001",
+      "form": "Incorporation",
+      "filed": "2016-06-20",
+      "financial_year": null,
+      "directors": [
+        "Ritu Menon",
+        "Sandeep Kulkarni"
+      ],
+      "capital_inr": 300000
+    },
+    {
+      "id": "S1002",
+      "form": "Accounts",
+      "filed": "2017-10-26",
+      "financial_year": "2016-17",
+      "unit": "lakhs",
+      "revenue": 64.2,
+      "profit": 2.1
+    },
+    {
+      "id": "S1003",
+      "form": "Accounts",
+      "filed": "2018-10-27",
+      "financial_year": "2017-18",
+      "unit": "lakhs",
+      "revenue": 118.5,
+      "profit": 7.7
+    },
+    {
+      "id": "S1004",
+      "form": "Annual return",
+      "filed": "2018-11-16",
+      "financial_year": "2017-18",
+      "shareholders": 2
+    },
+    {
+      "id": "S1005",
+      "form": "Accounts",
+      "filed": "2019-10-28",
+      "financial_year": "2018-19",
+      "unit": "lakhs",
+      "revenue": "not given",
+      "profit": 9.4
+    },
+    {
+      "id": "S1006",
+      "form": "Accounts",
+      "filed": "2020-10-29",
+      "financial_year": "2019-20",
+      "unit": "lakhs",
+      "revenue": 171.3,
+      "profit": 10.8
+    },
+    {
+      "id": "S1007",
+      "form": "Annual return",
+      "filed": "2020-11-18",
+      "financial_year": "2019-20",
+      "shareholders": 2
+    },
+    {
+      "id": "S1008",
+      "form": "Accounts",
+      "filed": "2021-10-20",
+      "financial_year": "2020-21",
+      "unit": "thousands",
+      "revenue": 15210,
+      "profit": -640
+    },
+    {
+      "id": "S1009",
+      "form": "Loan registered",
+      "filed": "2021-13-40",
+      "financial_year": null,
+      "lender": "Sample Bank",
+      "amount_inr": 2500000
+    },
+    {
+      "id": "S1010",
+      "form": "Accounts",
+      "filed": "2022-03-09",
+      "financial_year": "2020-21",
+      "unit": "lakhs",
+      "revenue": 152.1,
+      "profit": -6.4,
+      "note": "Revised"
+    },
+    {
+      "id": "S1011",
+      "form": "Accounts",
+      "filed": "2022-10-21",
+      "financial_year": "2021-22",
+      "unit": "lakhs",
+      "revenue": 236.8,
+      "profit": 15.2
+    },
+    {
+      "id": "S1012",
+      "filed": "2023-08-02",
+      "name": "Ritu Menon"
+    },
+    {
+      "id": "S1013",
+      "form": "Accounts",
+      "filed": "2023-10-22",
+      "financial_year": "2022-23",
+      "unit": "lakhs",
+      "revenue": 3.02,
+      "profit": 0.21
+    },
+    {
+      "id": "S1014",
+      "form": "Accounts",
+      "filed": "2024-10-23",
+      "financial_year": "2023-24",
+      "unit": "lakhs",
+      "revenue": 388.4,
+      "profit": 27.9
+    },
+    {
+      "id": "S1015",
+      "form": "Annual return",
+      "filed": "2024-11-22",
+      "financial_year": "2023-24",
+      "shareholders": 5
+    }
+  ]
+}

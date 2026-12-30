@@ -1,8 +1,8 @@
-import { useLayoutEffect, useState, type CSSProperties, type RefObject } from "react"
+import { useLayoutEffect, useState, type CSSProperties, type ReactNode, type RefObject } from "react"
 import type { Page, Story } from "@/write/story"
 import { MOST_PAGES } from "../can-play"
+import { Cloth } from "../cover"
 import { Chart } from "./chart"
-import { Cover } from "./cover"
 import { Missing } from "./missing"
 import { Paints } from "./paints"
 import { drawRiver, gapBetween, widthOf, type Stretch } from "./river"
@@ -15,7 +15,7 @@ import "./reading.css"
  * The story as an ordinary page, for reading without the 3D book.
  * Nothing on it waits for a scroll or an animation, so it can also be printed or read aloud.
  */
-export function Reading({ story }: { story: Story }) {
+export function Reading({ story, coverWords }: { story: Story; coverWords: ReactNode }) {
   const { opening, pages } = story
   const [ref, { width, height }] = useSize<HTMLElement>()
   const long = pages.length > MOST_PAGES
@@ -23,7 +23,12 @@ export function Reading({ story }: { story: Story }) {
   return (
     <>
       <Paints />
-      <Cover hook={story.hook} />
+      <Cloth foot={coverWords}>
+        <h1 className="display">
+          <span className="gilt">Every business keeps a book.</span>{" "}
+          <span className="hook">{story.hook}</span>
+        </h1>
+      </Cloth>
       <article
         id="story"
         className={long ? "reading long" : "reading"}

@@ -1,4 +1,4 @@
-import { memo, useEffect, useRef, useState } from "react"
+import { memo, useEffect, useRef, useState, type ReactNode } from "react"
 import { flushSync } from "react-dom"
 import type { Page, Story } from "@/write/story"
 import { money } from "@/write/words"
@@ -13,6 +13,8 @@ import "./book.css"
 
 interface Props {
   story: Story
+  /** The words at the bottom of the cover. */
+  coverWords: ReactNode
   view: View
   onView: (view: View) => void
   /** The book is ready, and can say where each part of the story is. */
@@ -23,7 +25,7 @@ interface Props {
 }
 
 /** The 3D book. The drawing itself is fetched separately, because it is large and not every computer can show it. */
-export function Book({ story, view, onView, onReady, onFail, onGo }: Props) {
+export function Book({ story, coverWords, view, onView, onReady, onFail, onGo }: Props) {
   const section = useRef<HTMLElement>(null)
   const book = useRef<Player | null>(null)
   const [places, setPlaces] = useState<{ version: number; placed: Placed } | null>(null)
@@ -69,13 +71,7 @@ export function Book({ story, view, onView, onReady, onFail, onGo }: Props) {
       <Spoken story={story} />
       <div className="stage">
         <canvas aria-hidden="true" />
-        <div className="cover-words">
-          <p>A company’s story, told from its filings</p>
-          <button type="button" onClick={() => onGo("story")}>
-            Open the book
-            <i aria-hidden="true" />
-          </button>
-        </div>
+        {coverWords}
         <p className="desk-words display" aria-hidden="true">
           {story.hook}
         </p>

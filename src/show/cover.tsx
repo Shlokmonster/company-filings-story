@@ -1,21 +1,37 @@
-import { go } from "../go"
+import type { ReactNode } from "react"
+import { aboutSource, type Source } from "@/source"
+import "./cover.css"
 
-/** The red cloth cover, with its title in gold. */
-export function Cover({ hook }: { hook: string }) {
+/** Red cloth with two rows of white stitches, and something between and under them. */
+export function Cloth({ children, foot }: { children: ReactNode; foot: ReactNode }) {
   return (
     <div id="top" className="cover">
       <i className="seam" />
-      <h1 className="display">
-        <span className="gilt">Every business keeps a book.</span> <span className="hook">{hook}</span>
-      </h1>
+      {children}
       <i className="seam" />
-      <div className="foot">
-        <p>A company’s story, told from its filings</p>
-        <button type="button" onClick={() => go("story")}>
-          Open the book
-          <i aria-hidden="true" />
-        </button>
-      </div>
+      {foot}
     </div>
   )
 }
+
+/** The words at the bottom of the cover: what this book is, and the way into it. */
+export function CoverWords({ source, onOpen }: { source: Source; onOpen: () => void }) {
+  return (
+    <div className="cover-words">
+      <p>
+        {aboutSource(source).cover} {source.from !== "filesure" && <Back />}
+      </p>
+      <button type="button" onClick={onOpen}>
+        Open the book
+        <i aria-hidden="true" />
+      </button>
+    </div>
+  )
+}
+
+/** The way back from any other file. */
+export const Back = () => (
+  <a className="quiet" href="/">
+    Back to Tarangini Packaging
+  </a>
+)

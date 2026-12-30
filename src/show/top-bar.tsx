@@ -5,6 +5,7 @@ const PARTS = [
   ["chart", "Chart"],
   ["checks", "Checks"],
   ["filings", "Filings"],
+  ["open", "Open a file"],
 ] as const
 
 interface Props {

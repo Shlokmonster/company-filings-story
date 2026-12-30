@@ -4,98 +4,6 @@
   height: 0;
 }
 
-/* ---------------------------------------------------------------- the cover */
-.cover {
-  position: relative;
-  min-height: 100svh;
-  display: grid;
-  grid-template-rows: auto 1fr auto auto;
-  overflow: hidden;
-  color: var(--cream);
-  background:
-    radial-gradient(75% 90% at 40% 42%, #ff5a3a2b, #0000 60%),
-    radial-gradient(120% 120% at 45% 45%, #0000 45%, #26040573), var(--cloth);
-}
-/* two rows of white stitches */
-.seam {
-  height: 26px;
-  margin-top: clamp(70px, 10svh, 104px);
-  background:
-    linear-gradient(90deg, #0000 5px, #efe1c6 5px 18px, #0000 18px) 0 0 / 23px 4px repeat-x,
-    linear-gradient(90deg, #0000 5px, #efe1c6 5px 18px, #0000 18px) 0 100% / 23px 4px repeat-x;
-  filter: drop-shadow(0 1.5px 1px #4a0607b3);
-}
-.cover h1 + .seam {
-  margin: 0;
-}
-.cover h1 {
-  align-self: center;
-  text-align: center;
-  padding: 24px var(--side);
-}
-.gilt {
-  display: block;
-  max-width: 7.2em;
-  margin-inline: auto;
-  font-size: min(14.4vw, 21svh);
-  line-height: 0.98;
-  padding-bottom: 0.08em;
-  color: #e9bd6c;
-  background: linear-gradient(
-    102deg,
-    #d09a45,
-    #f6dfa6 16%,
-    #dca955 29%,
-    #fbeabd 41%,
-    #cf9742 55%,
-    #f4d896 70%,
-    #c88f3d 84%,
-    #eccb82
-  );
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  filter: drop-shadow(0 1.5px 0 #5e0b0c) drop-shadow(0 0 1px #5e0b0c99);
-}
-.hook {
-  display: block;
-  margin-top: 0.62em;
-  font-size: clamp(27px, min(4.3vw, 6.4svh), 62px);
-}
-.cover .foot {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: 24px;
-  padding: clamp(18px, 3.4svh, 34px) clamp(20px, 3.4vw, 52px) clamp(20px, 3.6svh, 38px);
-  font-size: clamp(16px, 1.2vw, 19px);
-  line-height: 1.4;
-  text-wrap: balance;
-}
-.cover .foot button {
-  display: flex;
-  align-items: flex-end;
-  gap: 12px;
-  border: 0;
-  background: none;
-  padding: 8px 0;
-  font-weight: 600;
-  white-space: nowrap;
-}
-.cover .foot i {
-  width: 1.5px;
-  height: 40px;
-  background: linear-gradient(var(--cream), var(--cream)) 0 0/100% 40% no-repeat #f7ecd94d;
-  animation: drip 2.2s infinite cubic-bezier(0.6, 0, 0.3, 1);
-}
-@keyframes drip {
-  0% {
-    background-position: 0 -80%;
-  }
-  100% {
-    background-position: 0 180%;
-  }
-}
-
 /* ---------------------------------------------------------------- the long page */
 .reading {
   position: relative;
@@ -428,13 +336,6 @@ path.red {
 }
 
 @media (max-width: 760px) {
-  .gilt {
-    max-width: 4.2em;
-    font-size: min(24vw, 12.4svh);
-  }
-  .cover .foot p {
-    max-width: 12.5em;
-  }
   .opening .say {
     max-width: none;
   }
@@ -470,13 +371,6 @@ path.red {
   }
 }
 @media print {
-  .cover {
-    min-height: 0;
-    padding-bottom: 20px;
-  }
-  .cover .foot button {
-    display: none;
-  }
   .year,
   .checks li {
     break-inside: avoid;

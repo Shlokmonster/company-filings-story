@@ -10,6 +10,13 @@ export interface Trouble {
   details: string[]
 }
 
+/** A file of the reader's own is only kept in the tab where it was opened. */
+export const FILE_GONE: Trouble = {
+  title: "That book isn’t here any more.",
+  text: "A file that you open is only kept in its own tab, on your own device. Please open it again.",
+  details: [],
+}
+
 export function writeProblem(p: Problem): Trouble {
   switch (p.kind) {
     case "empty":

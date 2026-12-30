@@ -1,17 +1,14 @@
-.checks,
-.register {
+.sheets > section {
   width: 100%;
   max-width: 1440px;
   margin-inline: auto;
   padding-inline: var(--side);
 }
-.checks h2,
-.register h2 {
+.sheets h2 {
   font-size: clamp(42px, 6.2vw, 100px);
   max-width: 11em;
 }
-.checks .intro,
-.register .intro {
+.sheets .intro {
   font-family: "Text", serif;
   font-size: clamp(20px, 1.86vw, 28px);
   line-height: 1.4;

@@ -1,12 +1,15 @@
 import { memo, useCallback, useEffect, useRef, useState } from "react"
+import { linkTo, type Source } from "@/source"
 import type { Story } from "@/write/story"
 import { Book } from "./book/book"
 import type { View } from "./book/overlay"
 import type { Player } from "./book/play"
 import { fitsInBook } from "./can-play"
 import * as checks from "./checks"
+import { CoverWords } from "./cover"
 import { Footer } from "./footer"
 import { go, scrollToHeight } from "./go"
+import { OtherFilings } from "./open-file"
 import { Reading } from "./reading/reading"
 import * as register from "./register"
 import { TopBar } from "./top-bar"
@@ -18,7 +21,7 @@ const Register = memo(register.Register)
 const COVER: View = { on: "dark", scene: "cover", hidden: false, page: -1 }
 
 /** The whole page: the story, then the checks and the filings it came from. */
-export function StoryPage({ story }: { story: Story }) {
+export function StoryPage({ story, source }: { story: Story; source: Source }) {
   const canBeBook = fitsInBook(story.pages)
   const [asBook, setAsBook] = useState(window.loader.playsBook && canBeBook)
   const [view, setView] = useState(COVER)
@@ -44,10 +47,11 @@ export function StoryPage({ story }: { story: Story }) {
     else scrollToHeight(height)
   }, [])
 
+  const coverWords = <CoverWords source={source} onOpen={() => onGo("story")} />
   return (
     <>
       {asBook && (
-        <a className="skip" href="?view=page">
+        <a className="skip" href={linkTo({ view: "page" })}>
           Read the story as a plain page
         </a>
       )}
@@ -59,16 +63,21 @@ export function StoryPage({ story }: { story: Story }) {
       />
       <main>
         {asBook ? (
-          <Book story={story} view={view} onView={setView} onReady={onReady} onFail={onFail} onGo={onGo} />
+          <Book {...{ story, coverWords, view, onReady, onFail, onGo }} onView={setView} />
         ) : (
-          <Reading story={story} />
+          <Reading story={story} coverWords={coverWords} />
         )}
         <div className="sheets">
           <Checks checks={story.checks} onShow={onGo} />
           <Register entries={story.register} />
+          <OtherFilings />
         </div>
       </main>
-      <Footer onGo={onGo} other={asBook ? "page" : canBeBook && window.loader.hasChip ? "book" : null} />
+      <Footer
+        source={source}
+        otherView={asBook ? "page" : canBeBook && window.loader.hasChip ? "book" : null}
+        onGo={onGo}
+      />
     </>
   )
 }

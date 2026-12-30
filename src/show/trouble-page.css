@@ -1,0 +1,45 @@
+.trouble {
+  align-self: center;
+  justify-self: center;
+  padding: 30px clamp(20px, 5vw, 80px);
+  text-align: center;
+}
+.trouble .gilt {
+  max-width: 8.4em;
+  font-size: min(11.5vw, 14svh);
+}
+.trouble .body {
+  max-width: 30em;
+  margin: 1em auto 0;
+  font-size: clamp(19px, 1.7vw, 26px);
+  text-wrap: balance;
+}
+.trouble ul {
+  margin-top: 1.6em;
+  overflow-wrap: anywhere;
+}
+/* a violet button would drown in the red cloth */
+.cover .open-file {
+  margin: 0;
+}
+.cover .open-file label {
+  background: var(--cream);
+  color: var(--ink);
+}
+.cover .open-file p {
+  color: inherit;
+}
+.cover .ways {
+  align-items: center;
+  justify-content: center;
+  padding: clamp(18px, 3.4svh, 34px) var(--side) clamp(24px, 4.4svh, 46px);
+}
+/* a phone on its side */
+@media (max-height: 480px) {
+  .cover:has(.trouble) .seam:first-child {
+    margin-top: 18px;
+  }
+  .trouble {
+    padding-block: 12px;
+  }
+}
