@@ -1,0 +1,8 @@
+dist
+package-lock.json
+src/data
+src/fonts
+public/samples
+ai-chats
+test-results
+playwright-report
