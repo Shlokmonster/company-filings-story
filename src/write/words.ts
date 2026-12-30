@@ -1,4 +1,5 @@
 import type { Day } from "@/read/day"
+import type { Unread } from "@/read/filing"
 
 /* Small helpers that turn numbers, dates and lists into plain Indian English. */
 
@@ -37,6 +38,11 @@ export const listSome = (items: string[], most: number) =>
   items.length <= most
     ? list(items)
     : `${items.slice(0, most - 1).join(", ")} and ${count(items.length - most + 1, "other")}`
+
+/** The numbers of these filings, each named once: "S1102 and S1190". */
+export const ids = (filings: { id: string }[]) => list([...new Set(filings.map((f) => f.id))])
+/** A filing without a number is named by its place in the file. */
+export const nameOf = (f: Unread) => f.id ?? `Entry ${f.at + 1}`
 
 /** 2018 becomes "2018-19". */
 export const yearName = (start: number) => `${start}-${String((start + 1) % 100).padStart(2, "0")}`

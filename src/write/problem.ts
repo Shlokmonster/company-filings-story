@@ -1,6 +1,5 @@
 import { MOST_FILINGS, type Problem } from "@/read/read"
-import { nameOf } from "./notes"
-import { capital, indian, number } from "./words"
+import { capital, indian, nameOf, number } from "./words"
 
 /** What the page says when a file has no story in it. */
 export interface Trouble {

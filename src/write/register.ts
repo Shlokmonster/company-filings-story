@@ -1,9 +1,8 @@
 import type { Finding } from "@/check/check"
 import type { Company } from "@/clean/company"
 import type { Accounts, Filing, Unread } from "@/read/filing"
-import { nameOf } from "./notes"
 import type { Entry } from "./story"
-import { indian, listSome, shortDay, yearName } from "./words"
+import { indian, listSome, nameOf, shortDay, yearName } from "./words"
 
 const GROUP: Record<Filing["kind"], Entry["group"]> = {
   accounts: "accounts",
