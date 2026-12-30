@@ -1,5 +1,6 @@
 import type { Figures } from "@/clean/company"
-import { line, mix, smooth, wander, type Point } from "./shapes"
+import { mix, smooth } from "../curves"
+import { line, wander, type Point } from "./shapes"
 
 /** Part of the river, from one height on the page to another. */
 export interface Stretch {

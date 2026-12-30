@@ -1,11 +1,6 @@
-/* Small helpers for shapes that look made by hand, but come out the same on every visit. */
+import { mix, smooth } from "../curves"
 
-export const mix = (a: number, b: number, t: number) => a + (b - a) * t
-/** Goes from 0 to 1, slowly at both ends. */
-export const smooth = (t: number) => {
-  const c = Math.min(1, Math.max(0, t))
-  return c * c * (3 - 2 * c)
-}
+/* Small helpers for shapes that look made by hand, but come out the same on every visit. */
 
 const random = (n: number) => {
   const v = Math.sin(n * 127.1 + 11.7) * 43758.5453
