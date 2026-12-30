@@ -5,6 +5,9 @@ import react from "@vitejs/plugin-react"
 import { build, type HtmlTagDescriptor, type Plugin } from "vite"
 import { defineConfig } from "vitest/config"
 
+// Netlify tells the build where the page will live. A shared link needs the whole address of its picture
+process.env.VITE_SITE ??= process.env.URL ?? ""
+
 /** Puts the loader's script inside index.html, so that it shows before any other file has arrived. */
 function insideThePage(): Plugin {
   return {
