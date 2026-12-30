@@ -1,0 +1,50 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  rules:
+    name: Data rules, types and formatting
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+
+  page:
+    # this Linux computer has no graphics chip, so it tests the page to read. The Mac also tests the 3D book
+    name: The page in a browser, on ${{ matrix.computer }}
+    strategy:
+      fail-fast: false
+      matrix:
+        computer: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.computer }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps --no-shell chromium
+      - run: npm run test:page
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: what-the-browser-saw-on-${{ matrix.computer }}
+          path: |
+            playwright-report
+            test-results
+          retention-days: 7
