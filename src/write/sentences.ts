@@ -68,13 +68,14 @@ function sales(s: Scene, before: Before): string {
   const ratio = now / then
   if (s.afterGap) return salesAfterGap(ratio, yearName(before.year.start))
   if (s.isLast && now === biggest(s.company) && startsAsThread(s.company))
-    return "From a thread to the full width of the page"
+    return "From a thread to the widest ink in the book"
 
   // a short first year makes the next one look better than it was, so we say this is the first full one
   const full = isShort(s, before.year) ? " in its first full year" : ""
   if (ratio >= 2.95) return `${capital(times(ratio))} wider${full || " in one year"}`
   if (ratio >= 2.05) return `Sales more than double${full}`
   if (ratio >= 1.95) return `Sales double${full}`
+  if (ratio >= 1.85) return `Sales nearly double${full}`
   if (ratio >= 1.5 && ratio < 1.6) return `Sales grow by more than half${full}`
   if (ratio >= 1.05) return `Sales grow ${percent(ratio)}${full}`
   if (ratio > 0.95) return "Sales stay about the same"

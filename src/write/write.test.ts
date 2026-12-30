@@ -71,7 +71,7 @@ describe("our story", () => {
       "2021-22: ₹4.13 crore. Profit ₹29.8 lakh. The next page we have is twice as wide, and the gold is back. It was filed twice, so we use the second, revised version.",
       "2022-23: ₹6.38 crore. Profit ₹54 lakh. Sales grow by more than half. The company now has five shareholders, up from two.",
       "2023-24: ₹8.91 crore. Profit ₹77 lakh. Then, on paper, the company almost vanishes. The form says 8.91 lakhs. The year before was 638 lakhs.",
-      "2024-25: ₹11.25 crore. Profit ₹1.02 crore. From a thread to the full width of the page. Profit passes ₹1 crore for the first time.",
+      "2024-25: ₹11.25 crore. Profit ₹1.02 crore. From a thread to the widest ink in the book. Profit passes ₹1 crore for the first time.",
     ])
   })
 
