@@ -1,0 +1,126 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "./fonts.css";
+
+:root {
+  --ink: #2a1636;
+  --violet: #4a2373;
+  --green: #0b6148;
+  --cream: #f7ecd9;
+  --gold: #e9bd6c;
+  --red: #b3261e;
+  --faded: #5d4a63;
+  --rule: #2a163626;
+  /* photos of the paper, cloth and desk of our own 3D book */
+  --paper: url("../pictures/paper.webp") 0 0 / 450px #f9eeda;
+  --cloth: url("../pictures/cloth.webp") 0 0 / 780px #8c1618;
+  --desk: url("../pictures/desk.webp") 50% 50% / cover #1d1210;
+  /* the space at the left and right of the page */
+  --side: clamp(20px, 7.5vw, 108px);
+  /* the strip at the bottom of a phone that its own toolbar covers at first */
+  --safe: 0px;
+
+  /* the names that shadcn/ui uses for its colours */
+  --background: #f9eeda;
+  --foreground: var(--ink);
+  --muted-foreground: var(--faded);
+  --border: var(--rule);
+  --ring: var(--violet);
+  --secondary: #efe5d2;
+}
+@supports (height: 1svh) {
+  :root {
+    --safe: calc(100lvh - 100svh);
+  }
+}
+
+@theme inline {
+  --font-sans: "Hanken", system-ui, sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --color-secondary: var(--secondary);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+    background: #120b0d;
+  }
+  body {
+    margin: 0;
+    color: var(--ink);
+    font:
+      17px/1.5 "Hanken",
+      system-ui,
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+  }
+  button {
+    font: inherit;
+    color: inherit;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+  }
+}
+
+/* The four voices of the page: big headings, small labels, the story, and the green pen */
+.display {
+  font-family: "Display", serif;
+  font-weight: 400;
+  font-stretch: 75%;
+  letter-spacing: -0.012em;
+  line-height: 1.04;
+  text-wrap: balance;
+}
+.when {
+  font-size: clamp(15px, 1.15vw, 18px);
+  font-weight: 500;
+  letter-spacing: 0.005em;
+}
+.when b {
+  font-weight: 700;
+}
+.body {
+  font-family: "Text", serif;
+  font-size: clamp(20px, 1.95vw, 32px);
+  line-height: 1.36;
+  letter-spacing: -0.006em;
+  text-wrap: pretty;
+}
+.pen {
+  font-family: "Pen", cursive;
+  color: var(--green);
+}
+
+/* A plain button or link that looks like writing, with a line under it */
+.quiet {
+  border: 0;
+  background: none;
+  padding: 0;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+    animation: none !important;
+  }
+}

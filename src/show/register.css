@@ -1,0 +1,197 @@
+.register {
+  margin-top: clamp(110px, 13vw, 210px);
+}
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 18px 40px;
+  margin-top: clamp(40px, 4.4vw, 68px);
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px clamp(16px, 1.6vw, 25px);
+}
+.filters button {
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  padding: 8px 0;
+  font-weight: 500;
+  color: var(--faded);
+  transition:
+    color 0.2s,
+    border-color 0.2s;
+}
+.filters button:hover {
+  color: var(--ink);
+}
+.filters [aria-pressed="true"] {
+  color: var(--ink);
+  border-color: var(--violet);
+  font-weight: 600;
+}
+.search input {
+  width: 17em;
+  max-width: 100%;
+  padding: 8px 2px;
+  border: 0;
+  border-bottom: 1.5px solid #2a163699;
+  border-radius: 0;
+  background: none;
+  outline-offset: 6px;
+}
+.search input::placeholder {
+  color: var(--faded);
+}
+.register table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 22px;
+  font-size: 16.5px;
+  font-variant-numeric: tabular-nums;
+}
+.register th {
+  text-align: left;
+  font-weight: 500;
+  font-size: 14.5px;
+  color: var(--faded);
+  padding: 12px 18px 10px 0;
+  border-bottom: 1.5px solid #2a163680;
+}
+.register td {
+  padding: 14px 18px 14px 0;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: baseline;
+  overflow-wrap: anywhere;
+}
+.register tbody tr {
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.register tbody tr:hover {
+  background: #4a23730d;
+}
+.c-id button {
+  color: var(--violet);
+  text-align: left;
+}
+.c-form {
+  font-weight: 600;
+}
+.register :is(.c-date, .c-year, .c-id) {
+  white-space: nowrap;
+}
+.c-use.pen,
+.slip .pen {
+  font-size: 1.18em;
+  line-height: 1.2;
+}
+.more {
+  margin-top: 28px;
+  color: var(--violet);
+}
+.none:empty {
+  display: none;
+}
+.none {
+  padding: 52px 0;
+  font-family: "Text", serif;
+  font-size: 22px;
+}
+
+/* one filing, on a slip of paper that slides in from the side */
+.slip {
+  background: var(--paper) !important;
+  padding: clamp(26px, 5vw, 48px) !important;
+  color: var(--ink);
+}
+.slip-title {
+  font-size: 46px;
+  color: var(--ink);
+  padding-right: 40px;
+}
+.slip-sub {
+  font-size: 17px;
+}
+.slip h3 {
+  font-weight: 600;
+  margin: 34px 0 8px;
+  color: var(--green);
+}
+.slip dl {
+  border-top: 1px solid var(--rule);
+}
+.slip dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.slip dt {
+  color: var(--faded);
+}
+.slip dd {
+  font-weight: 600;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+.slip > button {
+  top: 22px;
+  right: 22px;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+}
+.slip > button svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* on a small screen each filing becomes a small block instead of a line in a table */
+@media (max-width: 860px) {
+  .register thead {
+    position: absolute;
+    clip-path: inset(50%);
+  }
+  .register table,
+  .register tbody {
+    display: block;
+  }
+  .register tr {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 2px 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .register td {
+    padding: 0;
+    border: 0;
+  }
+  .c-date,
+  .c-year {
+    text-align: right;
+  }
+  .c-says,
+  .c-use {
+    grid-column: 1 / -1;
+  }
+  .c-use:not(.pen) {
+    display: none;
+  }
+  .register .c-use.pen {
+    padding-top: 4px;
+  }
+  .search,
+  .search input {
+    width: 100%;
+  }
+  .filters button {
+    font-size: 16px;
+  }
+}

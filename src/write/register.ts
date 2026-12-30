@@ -5,6 +5,18 @@ import { nameOf } from "./notes"
 import type { Entry } from "./story"
 import { indian, listSome, shortDay, yearName } from "./words"
 
+const GROUP: Record<Filing["kind"], Entry["group"]> = {
+  accounts: "accounts",
+  return: "returns",
+  shares: "money",
+  loan: "money",
+  repaid: "money",
+  start: "people",
+  joined: "people",
+  left: "people",
+  other: "other",
+}
+
 /** The list of all filings, by date: what each one says, and how this page uses it. */
 export function writeRegister(company: Company, findings: Finding[], unread: Unread[]): Entry[] {
   const marks = markFilings(findings)
@@ -16,6 +28,7 @@ export function writeRegister(company: Company, findings: Finding[], unread: Unr
     year: "year" in f ? yearName(f.year) : "",
     says: whatItSays(f),
     use: marks.get(f.at) ?? "Used as filed",
+    group: GROUP[f.kind],
     marked: marks.has(f.at),
     raw: f.raw,
   }))
@@ -27,6 +40,7 @@ export function writeRegister(company: Company, findings: Finding[], unread: Unr
     year: "",
     says: f.why,
     use: "Couldn’t be read",
+    group: "other" as const,
     marked: true,
     raw: f.raw,
   }))

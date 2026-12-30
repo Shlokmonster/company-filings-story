@@ -1,0 +1,13 @@
+.footer {
+  display: grid;
+  gap: 22px;
+  justify-items: start;
+  padding: clamp(90px, 11vw, 170px) var(--side);
+  background: radial-gradient(70% 120% at 30% 40%, #0000, #3006068c), var(--cloth);
+  color: var(--cream);
+}
+.footer .display {
+  font-size: clamp(40px, 5.6vw, 90px);
+  max-width: 11em;
+  color: #f6d59a;
+}

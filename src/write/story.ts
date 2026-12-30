@@ -54,6 +54,8 @@ export interface Result {
 }
 export interface Pen {
   asFiled: Figures
+  /** The number on the form, which is right: "₹8.91". */
+  number: string
   struck: string
   written: string
   text: string
@@ -93,6 +95,8 @@ export interface Entry {
   year: string
   says: string
   use: string
+  /** What kind of paper it is, for the filters above the list. */
+  group: "accounts" | "returns" | "money" | "people" | "other"
   /** True when the green pen had something to say about it. */
   marked: boolean
   raw: unknown

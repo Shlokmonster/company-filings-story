@@ -1,0 +1,525 @@
+.paints {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
+/* ---------------------------------------------------------------- the cover */
+.cover {
+  position: relative;
+  min-height: 100svh;
+  display: grid;
+  grid-template-rows: auto 1fr auto auto;
+  overflow: hidden;
+  color: var(--cream);
+  background:
+    radial-gradient(75% 90% at 40% 42%, #ff5a3a2b, #0000 60%),
+    radial-gradient(120% 120% at 45% 45%, #0000 45%, #26040573), var(--cloth);
+}
+/* two rows of white stitches */
+.seam {
+  height: 26px;
+  margin-top: clamp(70px, 10svh, 104px);
+  --row: 0 0 / 23px 5px repeat-x radial-gradient(closest-side at 50%, #f3e6cd 78%, #0000) content-box;
+  background:
+    linear-gradient(90deg, #0000 5px, #efe1c6 5px 18px, #0000 18px) 0 0 / 23px 4px repeat-x,
+    linear-gradient(90deg, #0000 5px, #efe1c6 5px 18px, #0000 18px) 0 100% / 23px 4px repeat-x;
+  filter: drop-shadow(0 1.5px 1px #4a0607b3);
+}
+.cover h1 + .seam {
+  margin: 0;
+}
+.cover h1 {
+  align-self: center;
+  text-align: center;
+  padding: 24px var(--side);
+}
+.gilt {
+  display: block;
+  max-width: 7.2em;
+  margin-inline: auto;
+  font-size: min(14.4vw, 21svh);
+  line-height: 0.98;
+  padding-bottom: 0.08em;
+  color: #e9bd6c;
+  background: linear-gradient(
+    102deg,
+    #d09a45,
+    #f6dfa6 16%,
+    #dca955 29%,
+    #fbeabd 41%,
+    #cf9742 55%,
+    #f4d896 70%,
+    #c88f3d 84%,
+    #eccb82
+  );
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 1.5px 0 #5e0b0c) drop-shadow(0 0 1px #5e0b0c99);
+}
+.hook {
+  display: block;
+  margin-top: 0.62em;
+  font-size: clamp(27px, min(4.3vw, 6.4svh), 62px);
+}
+.cover .foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  padding: clamp(18px, 3.4svh, 34px) clamp(20px, 3.4vw, 52px) clamp(20px, 3.6svh, 38px);
+  font-size: clamp(16px, 1.2vw, 19px);
+  line-height: 1.4;
+  text-wrap: balance;
+}
+.cover .foot button {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  border: 0;
+  background: none;
+  padding: 8px 0;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.cover .foot i {
+  width: 1.5px;
+  height: 40px;
+  background: linear-gradient(var(--cream), var(--cream)) 0 0/100% 40% no-repeat #f7ecd94d;
+  animation: drip 2.2s infinite cubic-bezier(0.6, 0, 0.3, 1);
+}
+@keyframes drip {
+  0% {
+    background-position: 0 -80%;
+  }
+  100% {
+    background-position: 0 180%;
+  }
+}
+
+/* ---------------------------------------------------------------- the long page */
+.reading {
+  position: relative;
+  overflow: hidden;
+  background: var(--paper);
+}
+.river {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+path.ink {
+  fill: url(#ink) var(--violet);
+  stroke: #2b0f4f;
+  stroke-width: 1.6;
+  stroke-opacity: 0.6;
+}
+path.gold {
+  fill: url(#gold) var(--gold);
+  stroke: #241033;
+  stroke-width: 1.4;
+  stroke-opacity: 0.45;
+  paint-order: stroke;
+}
+path.red {
+  fill: #c8393b;
+}
+.opening,
+.year,
+.missing {
+  position: relative;
+  padding-inline: var(--side);
+}
+.opening {
+  padding-top: clamp(90px, 11vw, 180px);
+  padding-bottom: clamp(56px, 6vw, 100px);
+}
+.say {
+  font-size: clamp(38px, 5.1vw, 82px);
+  margin-top: 0.34em;
+}
+.opening .say {
+  max-width: min(52vw, 11.5em);
+}
+.opening .much {
+  font-size: clamp(28px, 3.3vw, 52px);
+  max-width: min(54vw, 17em);
+}
+/* the founders sign the first page. A long name is written smaller, so it stays on one line */
+.signed {
+  --most: 52vw;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.1em 1.1em;
+  margin-top: 0.9em;
+  color: var(--violet);
+  font-size: clamp(34px, 4vw, 62px);
+  line-height: 1.3;
+  white-space: nowrap;
+}
+.signed span {
+  font-family: "Sign A", cursive;
+  font-size: min(0.8em, var(--most) / var(--letters) / 0.66);
+  rotate: -2deg;
+}
+.signed span + span {
+  font-family: "Sign B", cursive;
+  font-size: min(1.5em, var(--most) / var(--letters) / 0.42);
+}
+
+.year {
+  padding-block: clamp(56px, 7.4vw, 128px);
+}
+/* the words stay clear of the ink */
+.year > * {
+  max-width: min(39vw, 640px, var(--room) - var(--side) - 40px);
+}
+.year .amount {
+  max-width: calc(var(--room) - var(--side) - 40px);
+}
+/* a corrected number lies next to a mere thread of ink, so it has more room */
+@media (min-width: 761px) {
+  .year .amount.corrected {
+    max-width: none;
+    flex-wrap: nowrap;
+  }
+}
+.amount {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 0.1em;
+  font-size: clamp(66px, 10.4vw, 188px);
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  margin: 0.16em 0 0 -0.03em;
+  color: var(--violet);
+}
+.unit {
+  font-size: 0.42em;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+.result {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6em;
+  margin-top: 0.9em;
+  font-size: clamp(17px, 1.4vw, 22px);
+  font-weight: 600;
+}
+.result i {
+  flex: none;
+  width: 2.1em;
+  height: 0.55em;
+  background: linear-gradient(100deg, #d9a650, #f8e4ae 35%, #dcab58 60%, #efcd86);
+  box-shadow: 0 0 0 1px #6b430f40;
+}
+.result i.loss {
+  background: #c8393b;
+}
+.result i.even {
+  background: none;
+  height: 0;
+  border-top: 2px solid;
+}
+.year .body {
+  margin-top: 0.75em;
+}
+
+/* the green pen */
+.unit.struck {
+  position: relative;
+}
+.unit.struck::after {
+  content: "";
+  position: absolute;
+  inset: 48% -8% auto;
+  height: 0.09em;
+  background: var(--green);
+  border-radius: 50%;
+  rotate: -5deg;
+}
+.unit.pen {
+  margin-left: 0.15em;
+  font-size: 0.46em;
+  translate: 0 -0.1em;
+  rotate: -4deg;
+}
+.year .from-here {
+  margin-top: 1.5em;
+  color: var(--green);
+}
+.year .note {
+  margin-top: 1.1em;
+  font-size: clamp(19px, 1.9vw, 28px);
+  line-height: 1.4;
+  rotate: -1.4deg;
+}
+.stamps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 28px;
+}
+.stamps.beside {
+  position: absolute;
+  max-width: none;
+  left: calc(var(--side) + min(39vw, 640px) + 1.5vw);
+  bottom: clamp(70px, 8vw, 140px);
+  margin: 0;
+}
+.stamp {
+  width: clamp(112px, 12.6vw, 190px);
+  height: auto;
+  rotate: -9deg;
+  color: #23307f;
+  filter: url(#worn);
+  mix-blend-mode: multiply;
+}
+.stamp.loan {
+  color: #b02a2f;
+  rotate: 7deg;
+}
+
+/* the page that was torn out */
+.missing {
+  color: var(--cream);
+  padding-block: clamp(130px, 14vw, 230px);
+}
+.hole {
+  position: absolute;
+  inset: 0;
+}
+.hole .lip {
+  fill: #fdf6e8;
+}
+.hole .shade {
+  fill: none;
+  stroke: #0a0504;
+  stroke-opacity: 0.13;
+}
+.missing > :not(.hole) {
+  position: relative;
+}
+.missing .body {
+  max-width: 26em;
+  margin-top: 1em;
+  color: #f7ecd9d9;
+}
+.hands {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1em 1.6em;
+  margin-top: 0.9em;
+  font-size: clamp(46px, 5.4vw, 86px);
+  line-height: 1.15;
+  color: var(--gold);
+}
+.hands .left {
+  font-family: "Sign B", cursive;
+  position: relative;
+  opacity: 0.72;
+}
+.hands .left::after {
+  content: "";
+  position: absolute;
+  inset: 52% -3% auto;
+  height: 2px;
+  background: var(--gold);
+  rotate: -2deg;
+}
+.hands .joined {
+  font-family: "Sign C", cursive;
+}
+
+/* ---------------------------------------------------------------- more than twelve years: a line for each */
+.long .year,
+.long .missing {
+  padding-block: 22px;
+  border-top: 1px solid var(--rule);
+}
+.long .year {
+  display: grid;
+  grid-template-columns: 9.2em 8.6em 1fr;
+  gap: 2px 20px;
+  align-items: baseline;
+}
+.long .year > * {
+  max-width: none;
+  margin: 0;
+}
+.long .year .body,
+.long .year .note,
+.long .year .stamps {
+  grid-column: 2 / -1;
+  max-width: min(44vw, var(--room) - var(--side) - 180px);
+}
+.long .amount {
+  font-size: 40px;
+  line-height: 1;
+}
+.long .result {
+  font-size: 16px;
+}
+.long .body {
+  font-size: 18px;
+  line-height: 1.42;
+}
+.long .stamps,
+.long .hands {
+  display: none;
+}
+.long .missing {
+  padding-block: 92px;
+}
+.long .missing .say {
+  font-size: 34px;
+}
+
+/* ---------------------------------------------------------------- the chart */
+.chart {
+  position: relative;
+  z-index: 1;
+  padding: clamp(84px, 9vw, 150px) var(--side) clamp(90px, 9vw, 150px);
+  background: var(--desk);
+  color: var(--cream);
+  box-shadow: inset 0 22px 30px -12px #000c;
+}
+.chart h2 {
+  font-size: clamp(42px, 6.2vw, 100px);
+}
+.chart .lead {
+  margin-top: 0.7em;
+  font-size: clamp(17px, 1.4vw, 21px);
+  color: #f7ecd9d1;
+}
+.chart .sheet {
+  position: relative;
+  margin-top: clamp(40px, 4.4vw, 70px);
+}
+.chart svg {
+  display: block;
+  filter: drop-shadow(8px 14px 14px #000a);
+}
+.chart ol {
+  display: grid;
+  margin-top: 18px;
+}
+.chart li {
+  display: grid;
+  gap: 1px;
+  justify-items: center;
+  text-align: center;
+  font-size: clamp(13px, 1.06vw, 16px);
+  line-height: 1.3;
+  white-space: nowrap;
+}
+.chart li b {
+  font-weight: 600;
+}
+.chart li span {
+  color: #f7ecd9bf;
+}
+.chart li .loss {
+  color: #ff9d96;
+}
+.fold {
+  fill: url(#towards-light);
+}
+.fold.away {
+  fill: url(#away-from-light);
+}
+.chart:not(.lying) .sheet {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+}
+.chart:not(.lying) ol {
+  margin: 0;
+  flex: 1;
+}
+.chart:not(.lying) li {
+  justify-items: start;
+  align-content: center;
+  text-align: left;
+  font-size: 14.5px;
+}
+.picked {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 28px;
+  margin-top: 26px;
+  padding-top: 16px;
+  border-top: 1px solid #f7ecd94d;
+  font-size: clamp(16px, 1.4vw, 20px);
+}
+.picked b {
+  font-weight: 600;
+}
+
+/* the checks and the filings lie on the same paper */
+.sheets {
+  position: relative;
+  background: var(--paper);
+  padding-block: clamp(90px, 12vw, 190px) clamp(90px, 11vw, 170px);
+}
+
+@media (max-width: 760px) {
+  .gilt {
+    max-width: 4.2em;
+    font-size: min(24vw, 12.4svh);
+  }
+  .cover .foot p {
+    max-width: 12.5em;
+  }
+  .opening .say {
+    max-width: none;
+  }
+  .opening .much {
+    max-width: 74vw;
+  }
+  .signed {
+    --most: 66vw;
+    max-width: 66vw;
+  }
+  .year > *,
+  .year .amount {
+    max-width: calc(var(--room) - var(--side) - 24px);
+  }
+  .reading .body {
+    font-size: 19px;
+  }
+  .missing .body {
+    font-size: 20px;
+  }
+  .long .year {
+    display: block;
+  }
+  .long .year .body,
+  .long .year .note {
+    max-width: calc(var(--room) - var(--side) - 24px);
+  }
+  .long .amount {
+    margin-top: 4px;
+  }
+  .long .result {
+    margin: 4px 0 6px;
+  }
+}
+@media print {
+  .cover {
+    min-height: 0;
+    padding-bottom: 20px;
+  }
+  .cover .foot button {
+    display: none;
+  }
+  .year,
+  .checks li {
+    break-inside: avoid;
+  }
+}

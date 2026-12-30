@@ -1,0 +1,52 @@
+/* Trimmed to Latin letters. Licences: src/fonts/LICENCES.txt
+   Hanken has no rupee sign, so that one letter comes from the reader's own phone or computer. */
+@font-face {
+  font-family: "Display";
+  src: url("../fonts/display.woff2") format("woff2");
+  font-stretch: 75%;
+  font-display: block;
+}
+@font-face {
+  font-family: "Display";
+  src: url("../fonts/display-rupee.woff2") format("woff2");
+  font-stretch: 75%;
+  font-display: block;
+  unicode-range: U+20B9;
+}
+@font-face {
+  font-family: "Text";
+  src: url("../fonts/text.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Text";
+  src: url("../fonts/text-rupee.woff2") format("woff2");
+  font-display: block;
+  unicode-range: U+20B9;
+}
+@font-face {
+  font-family: "Hanken";
+  src: url("../fonts/hanken.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pen";
+  src: url("../fonts/pen.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Sign A";
+  src: url("../fonts/sign-a.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Sign B";
+  src: url("../fonts/sign-b.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Sign C";
+  src: url("../fonts/sign-c.woff2") format("woff2");
+  font-display: block;
+}

@@ -11,8 +11,10 @@ const MOST = 3
 export function writeSentences(s: Scene): string {
   const all = s.before
     ? [
-        loansArrive(s),
+        // the last page ends the story of the ink, so there the sales come first
+        s.isLast ? null : loansArrive(s),
         salesAndResult(s, s.before),
+        s.isLast ? loansArrive(s) : null,
         firstGold(s),
         doubt(s),
         filedAgain(s),
@@ -169,5 +171,9 @@ function shareholders(s: Scene): string | null {
     .map(known)
     .findLast((n) => n !== undefined)
   if (now === undefined || then === undefined || now === then) return null
-  return `The company now has ${count(now, "shareholder")}, ${now > then ? "up" : "down"} from ${number(then)}.`
+  const digits = Math.max(now, then) > 12
+  const [people, earlier] = digits
+    ? [`${indian(now)} shareholders`, indian(then)]
+    : [count(now, "shareholder"), number(then)]
+  return `The company now has ${people}, ${now > then ? "up" : "down"} from ${earlier}.`
 }

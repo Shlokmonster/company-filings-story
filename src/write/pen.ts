@@ -10,12 +10,12 @@ const unitFinding = (s: Scene) =>
   s.findings.find((f): f is WrongUnit => f.rule === "wrong unit" && f.filing === s.year.accounts)
 
 /** "8.91 lakhs", exactly as the form has it. */
-export const asWritten = (f: Accounts) => `${f.written.revenue.toLocaleString("en-IN")} ${f.unit}`
+export const asWritten = (f: Accounts) => `${f.written.revenue.toLocaleString("en-IN")}\u00a0${f.unit}`
 
 /** Another year's sales in the unit this form uses, so the two can be compared at a glance. */
 function inSameUnit(f: Accounts, revenue: number): string {
   const amount = revenue / inRupees(1, f.unit)
-  return `${amount < 100 ? twoPlaces(amount) : indian(amount)} ${f.unit}`
+  return `${amount < 100 ? twoPlaces(amount) : indian(amount)}\u00a0${f.unit}`
 }
 
 /** The correction of a year whose unit was wrong: first what the form says, then what the pen makes of it. */
@@ -29,6 +29,7 @@ export function writePen(s: Scene): { before: string; pen: Pen } | null {
     before: `Then, on paper, the company ${drama}. The form says ${asWritten(f.filing)}. The year before was ${inSameUnit(f.filing, s.before!.figures.revenue)}.`,
     pen: {
       asFiled,
+      number: `₹${f.filing.written.revenue.toLocaleString("en-IN")}`,
       struck: f.filing.unit,
       written: f.unit,
       text: small

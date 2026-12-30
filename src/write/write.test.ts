@@ -155,6 +155,7 @@ describe("other companies", () => {
       repaid("2020-02-01", 500000),
       left("2019-06-01", "Asha"),
       accounts(2019, 800),
+      accounts(2020, 800),
     )
     expect(second).toBe(
       "A ₹5\u00a0lakh loan arrives in May. Sales double. The ₹5\u00a0lakh loan is paid back in February.",
@@ -165,7 +166,7 @@ describe("other companies", () => {
       fileOf(accounts(2013, 355), accounts(2014, 410, { unit: "crores" }), accounts(2015, 470)),
     )
     expect(story.pages[1].text).toBe(
-      "Then, on paper, the company grows beyond belief. The form says 410 crores. The year before was 3.55 crores.",
+      "Then, on paper, the company grows beyond belief. The form says 410\u00a0crores. The year before was 3.55\u00a0crores.",
     )
     expect(story.pages[1].pen).toMatchObject({ struck: "crores", written: "lakhs" })
   })
