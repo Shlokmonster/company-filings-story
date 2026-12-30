@@ -8,8 +8,8 @@ const FILTERS: [name: string, test: (e: Entry) => boolean][] = [
   ["All", () => true],
   ["Accounts", (e) => e.group === "accounts"],
   ["Annual returns", (e) => e.group === "returns"],
-  ["Shares and loans", (e) => e.group === "money"],
   ["Company and directors", (e) => e.group === "people"],
+  ["Shares and loans", (e) => e.group === "money"],
   ["Marked by the pen", (e) => e.marked],
 ]
 /** A long list is shown in parts, so a slow phone doesn't have to draw thousands of lines at once. */
