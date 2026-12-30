@@ -1,14 +1,12 @@
 import { AxeBuilder } from "@axe-core/playwright"
 import { test as plainTest, type Page } from "@playwright/test"
-import type { Camera } from "../src/show/book/camera"
-import type { Lens } from "../src/show/book/lens"
-import type { Placed } from "../src/show/book/place"
+import type { Stand } from "../src/show/book/stand"
 import { expect, expectNoSideways, open, test } from "./open"
 
 declare global {
   interface Window {
     /** Only in the build for these tests. */
-    book: { stand: { camera: Camera; lens: Lens; placed: Placed } }
+    book: { stand: Stand }
   }
 }
 
@@ -84,6 +82,32 @@ test.describe("the 3D book", () => {
     })
     expect(lost).toEqual([])
     await expectNoSideways(page)
+  })
+
+  test("finds your place again when a phone is turned", async ({ page, isMobile }) => {
+    test.skip(!isMobile, "Nobody turns a laptop on its side")
+    /** The year that is closest to the middle of the screen. */
+    const year = () =>
+      page.evaluate(() => {
+        const { camera, placed } = window.book.stand
+        const far = placed.stops.map((stop) => Math.abs(stop - camera.viewAt(scrollY)))
+        return far.indexOf(Math.min(...far))
+      })
+    await page.evaluate(async () => {
+      const { camera, placed } = window.book.stand
+      scrollTo(0, camera.scrollFor(placed.stops[5]))
+      // nobody can turn a phone before the next two pictures
+      for (let i = 0; i < 2; i++) await new Promise(requestAnimationFrame)
+    })
+    expect(await year()).toBe(5)
+    for (const [width, height] of [
+      [844, 390],
+      [390, 844],
+    ]) {
+      await page.setViewportSize({ width, height })
+      await page.waitForFunction((width) => window.book.stand.layout.width === width, width)
+      expect(await year()).toBe(5)
+    }
   })
 
   test("corrects lakhs to crores with the pen, and ends as a chart", async ({ page }) => {

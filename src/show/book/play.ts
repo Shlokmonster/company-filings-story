@@ -1,5 +1,5 @@
 import type { Story } from "@/write/story"
-import { clamp, mix } from "../curves"
+import { mix } from "../curves"
 import { Camera, type Shot } from "./camera"
 import { measureCover, type CoverSize } from "./cover"
 import { Folds } from "./folds"
@@ -11,6 +11,7 @@ import { AFTER, Overlay, type View } from "./overlay"
 import { Pace } from "./pace"
 import { arrange, type Placed } from "./place"
 import { BookScene } from "./scene"
+import { bookmark, type Stand } from "./stand"
 
 export interface Hooks {
   /** How much of the book is ready, from 0 to 1. */
@@ -20,17 +21,6 @@ export interface Hooks {
   onView: (view: View) => void
   /** The screen has changed, and now there is no good place for the words. */
   onNoRoom: () => void
-}
-
-/** Everything that belongs to one size of the screen. */
-interface Stand {
-  layout: Layout
-  placed: Placed
-  cover: CoverSize
-  folds: Folds
-  lens: Lens
-  camera: Camera
-  overlay: Overlay
 }
 
 const seconds = (n: number) => new Promise<void>((done) => setTimeout(done, n * 1000))
@@ -171,12 +161,12 @@ export class Player {
     this.hooks.onPlaced(placed)
     this.section.style.height = `${camera.ends + height}px`
     const overlay = new Overlay(this.stage, layout, placed, camera, folds, lens, scene)
-    const bookmark = before && this.bookmark(before)
+    const findAgain = before && bookmark(this.at, before)
     this.stand = { layout, placed, cover, folds, lens, camera, overlay }
     this.moves = new Moves(scene, layout, camera)
     this.wide = innerWidth
     this.fresh = true
-    if (bookmark) scrollTo(0, (this.scroll = this.at = bookmark(this.stand)))
+    if (findAgain) scrollTo(0, (this.scroll = this.at = findAgain(this.stand)))
   }
 
   /** The title is as large as the first view allows. */
@@ -186,27 +176,6 @@ export class Player {
     const widest = Math.max(...lines.map((line) => this.widthOf(line, "display", 100))) / 100
     const room = [(width / near) * (tall ? 0.9 : 0.82), ((height - toolbar) / near) * (tall ? 0.52 : 0.46)]
     this.scene.title(lines, Math.min(room[0] / widest, room[1] / lines.length))
-  }
-
-  /** Remembers where the reader is, in a way that still makes sense after a phone has been turned on its side. */
-  private bookmark({ camera, placed, layout }: Stand): (now: Stand) => number {
-    const { at } = this
-    const between = (a: number, b: number) => clamp((at - a) / (b - a))
-    if (at < camera.opened) return (now) => between(0, camera.opened) * now.camera.opened
-    if (at >= camera.penFrom && at < camera.penTo) {
-      const share = between(camera.penFrom, camera.penTo)
-      return (now) => mix(now.camera.penFrom, now.camera.penTo, share)
-    }
-    if (at < camera.lifts) {
-      const view = camera.viewAt(at)
-      const far = placed.stops.map((stop) => Math.abs(stop - view))
-      const nearest = far.indexOf(Math.min(...far))
-      const off = (view - placed.stops[nearest]) / layout.yearLength
-      return (now) => now.camera.scrollFor(now.placed.stops[nearest] + off * now.layout.yearLength)
-    }
-    if (at < camera.ends)
-      return (now) => mix(now.camera.lifts, now.camera.ends, between(camera.lifts, camera.ends))
-    return (now) => now.camera.ends + at - camera.ends
   }
 
   /** Draws one picture of every kind of scene while the loader still covers the page, because the first time is always slow. */
