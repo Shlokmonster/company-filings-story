@@ -25,8 +25,8 @@ function Group({ title, notes, onShow }: { title: string; notes: Note[]; onShow:
     <>
       <h3>{title}</h3>
       <ul>
-        {notes.map((note) => (
-          <li key={note.title}>
+        {notes.map((note, i) => (
+          <li key={i}>
             <h4 className="display">{note.title}</h4>
             <p className="says">
               <span className="label">The papers say</span>

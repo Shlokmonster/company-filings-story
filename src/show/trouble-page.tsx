@@ -26,8 +26,8 @@ export function TroublePage({ trouble }: { trouble: Trouble }) {
           <p className="body">{text}</p>
           {details.length > 0 && (
             <ul>
-              {details.map((detail) => (
-                <li key={detail}>{detail}</li>
+              {details.map((detail, i) => (
+                <li key={i}>{detail}</li>
               ))}
             </ul>
           )}
