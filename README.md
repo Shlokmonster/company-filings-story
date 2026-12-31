@@ -89,4 +89,4 @@ The first six are settled by the papers themselves. The other five can't be, so 
 - Extra time for late accounts is only known for 2019-20 and 2020-21.
 - The story uses the eight kinds of filings in this file. Any other kind is listed, but not told.
 
-The company and every figure are made up, and were provided by FileSure for this project. The page was built with Claude Code, and every chat is in `ai-chats/`, unedited.
+The company and every figure are made up, and were provided by FileSure for this project. The page was built with Claude Code. The chat it was built in is in [`ai-chats/`](ai-chats), unedited, copied from its own log with `npm run chats`.
